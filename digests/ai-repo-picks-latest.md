@@ -1,34 +1,34 @@
-# 值得配置吗？AI 仓库每日 Top 10 · 2026-11-30
+# 值得配置吗？AI 仓库每日 Top 10 · 2026-12-01
 
-采集时间：2026-11-30T03:26:00.449Z。每日综合榜及 9 个语言榜采样，AI 相关性依据仓库介绍及 topics；去重后按今日新增 Stars 降序取前十。
+采集时间：2026-12-01T10:51:28.738Z。每日综合榜及 9 个语言榜采样，AI 相关性依据仓库介绍及 topics；去重后按今日新增 Stars 降序取前十。
 排序依据为 GitHub Trending 报告的今日新增 Stars；不是总 Stars，也不是全 GitHub 的穷尽排名。建议是基于 README 的初评，未经本机安装验证。
 
 | 排名 | 仓库 | 今日新增 Stars | 总 Stars | 功能简介 | 是否值得配置 | Windows / 成本与前置条件 | 与现有工具的关系 |
 | ---: | :--- | ---: | ---: | :--- | :--- | :--- | :--- |
-| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 1221 | 28764 | Claude Code 渗透测试技能包，覆盖漏洞挖掘、侦察与报告 | 不建议配置：功能集中于授权漏洞挖掘与外部红队，和办公文档、工程审查、知识库及自动化主线关联弱；除非有安全测试任务，否则配置收益低。 | 需 Claude Code 等兼容技能框架；README 提到 Windows PowerShell 安装脚本；Burp 与 HackerOne 可选；API 费用未确认。 | 与 Codex、Claude Code、Pi 的技能机制可能重叠，需核对已有配置；安全测试能力属补充。 |
-| 2 | [obra/superpowers](https://github.com/obra/superpowers) | 826 | 329980 | 面向编码代理的技能框架与软件开发流程方法论 | 可观望：可辅助规划、TDD 与子代理协作，对自动化和工程审查有参考；但偏软件开发，办公文档与知识库收益需验证，Windows 原生兼容未明示。 | 需在 Claude Code、Codex、Pi 等对应代理中分别安装；安装依赖与系统兼容性未完整确认，模型 API 费用随服务，未确认免费。 | 与现有 Claude Code、Codex、Pi 的技能或插件体系可能重叠，需核对配置；可作方法论补充。 |
-| 3 | [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | 715 | 9242 | 移动应用上架前扫描 App Store/Google Play 拒审风险。 | 可观望：若项目涉及 iOS/Android 发布，可在 Codex/Claude Code 提交前审查；当前办公文档与工程审查场景关联较弱，先核对是否有移动发布需求。 | 需 git 与 bash；非 Claude Code 工具还需 python3；Windows 原生支持未确认，需兼容 shell；硬件无特殊要求；费用/许可需核对。 | 与 Claude Code/Codex 的钩子机制可集成；需核对现有工程审查与发布流程是否已有同类检查。 |
-| 4 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 655 | 213071 | 将网页/PDF/Office 文档抓取为 Markdown，并提供搜索与 MCP 接入。 | 值得配置：对网页资料入库和自动化采集有直接补充，且可接入 Codex/Claude Code；需先验证 Windows 下 Rust、浏览器与云 API 计费。 | Local 需 Rust、C 编译器与 Chrome/Chromium，MCP 需 Node.js 22+；Windows 原生未确认，可能需 WSL/Docker；云 API 费用未确认；自托管 AGPL-3.0。 | 需核对现有网页检索/采集或 MCP 工具；可补充结构化抓取与文档转 Markdown。 |
-| 5 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 638 | 201551 | 面向 AI 编码代理的极简写码技能插件，主张少写代码、优先复用现有实现。 | 可观望：提供 Claude Code 与 Codex 的插件安装方式，MIT 许可，未见额外 API 费用；但效果数据均来自作者自测，且会全局改变代理行为，可能影响工程审查的严谨度，宜先在非关键仓库试用。 | 需 Claude Code 或 Codex，按插件市场流程安装，部分面板功能要求 Claude Code 2.1.290+ 且在终端或桌面端可用；纯提示与技能层，硬件与 API 收费未确认，Windows 原生兼容性未明确说明。 | 与现有 Codex、Claude Code 直接叠加；需核对已有的 AGENTS.md、规则文件与 hooks 是否冲突。 |
-| 6 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 557 | 18778 | 本地优先的 AI 视频剪辑桌面工具，把长视频自动剪成带字幕、封面和文案的短视频。 | 不建议配置：用户关注办公文档、工程审查、知识库与自动化，批量短视频出片不在其列；安装包与本地模型依赖较重，投入产出与现有工作流不匹配。 | Windows 10/11 x64 安装包，自带 Python 与 FFmpeg；可选用本地 Ollama/LM Studio 加 Whisper 离线运行，或自备云端 API Key 按量计费；显存等硬件门槛未确认。 | 与现有编码代理无功能重叠；其 MCP 服务可被 agent 调用，但剪辑场景独立，需核对是否已有视频转写或知识库管线。 |
-| 7 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 552 | 77593 | 跨 Reddit、X、YouTube、HN 等近期内容检索并综合研究简报 | 可观望：可与 Codex/Claude Code 集成，补充近30天技术舆情调研；但多源密钥、付费与 Windows 兼容未确认，且非办公文档/工程审查核心 | 需 Node/npx；Claude Desktop 需 Python 3.12+，其 Windows 支持明确延期；多源 API Key 或浏览器会话，部分源收费；Codex 路径与 DeepSeek/Pi Agent 适配未确认 | 与现有代理的联网检索、通用调研和知识库采集可能重叠，需核对已配置搜索插件 |
-| 8 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 547 | 313076 | 为 Claude Code/Codex 等代理加装规划、记忆、审查与技能工作流 | 可观望：与工程审查和自动化契合，且提供 Windows/Codex/Claude Code 路径；但会改 hooks 与配置，需先评估与现有代理栈冲突 | Node.js 18+、Git、Claude Code 2.1+；Windows 有引导安装；MIT 开源，Pro 私有仓库 $19/座/月起，模型/API 费用及 DeepSeek/Pi Agent 适配未确认 | 与 Claude Code/Codex 自带技能、记忆、审查流程及现有自动化编排重叠，需核对配置 |
-| 9 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 530 | 75579 | 为编程助手生成自包含 HTML/SVG 图表，支持 52 种图型。 | 值得配置：可把架构、流程说明直接转成图表，便于工程审查与文档交付；已明确支持 Codex、Claude Code、Pi，Windows 无符号链接时回退复制。 | 需 Node/npx 或插件市场；Windows 原生可装，符号链接需开发者模式，否则复制；无额外服务端，宿主模型费用未确认。 | 需核对已有 Mermaid/绘图流程；作为技能补充 Codex、Claude Code、Pi 的图表产出。 |
-| 10 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | 353 | 73084 | 从零训练 64M 级小语言模型的教学与训练项目。 | 不建议配置：核心用途是从零训练极小模型的学习实验，不直接服务办公文档、工程审查或知识库；GPU 训练成本与当前工具目标不匹配。 | 需 Python/PyTorch/CUDA；README 实测单卡 RTX 3090 可跑 SFT；Windows 原生支持未确认，宜 WSL/Linux；云 GPU 有费用。 | 与现有 Codex、Claude、DeepSeek 的推理使用不重叠，属训练学习；需核对已有实验环境。 |
+| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 1516 | 30842 | 面向漏洞挖掘与外部红队的 Claude 技能包，含检测模式与报告流程。 | 不建议配置：用户关注办公文档、工程审查、知识库与自动化；该仓库偏安全渗透测试，非核心需求，除非有授权安全测试场景。 | 提供 Windows PowerShell 安装脚本；可选 HackerOne/Burp MCP；Python/pipx 等依赖及 API 费用未确认。 | 安装方式与 Claude Code/Codex 技能系统重叠；功能领域与现有办公/工程工具无直接重叠，需核对安全测试需求。 |
+| 2 | [obra/superpowers](https://github.com/obra/superpowers) | 911 | 331227 | 为编码代理提供技能化软件开发方法论与子代理工作流。 | 可观望：支持用户已有的 Codex、Claude Code、Pi，可增强工程流程与审查；但偏软件开发，需确认是否契合办公与知识库工作流。 | 各代理通过插件/包安装，Windows 原生兼容性未明确；可能需 Git/Node/Python，API 费用未确认。 | 与 Claude Code、Codex、Pi 的插件/技能系统直接重叠；补充工程方法论，需核对已有技能配置。 |
+| 3 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 857 | 202558 | 给编码代理注入少写代码、审查与审计技能。 | 可观望：与 Codex/Claude Code 可集成，适合代码审查和审计；但主要面向编码，钩子需信任，Windows 兼容未确认，建议先在代码库试用。 | 需 Claude Code 或 Codex 的插件/技能机制；Codex 需信任生命周期钩子；Windows 原生兼容未确认；无独立 API 收费证据。 | 与现有 Codex/Claude Code 编码代理互补，需核对已装技能及审查流程。 |
+| 4 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 794 | 214081 | 抓取网页并转为 Markdown，提供搜索、爬站和代理接口。 | 值得配置：可给知识库和自动化补充网页采集、搜索与 MCP 接口；本地版可减少云依赖，但计费、部署和 Windows 兼容需核实。 | 本地版单二进制、localhost API；云版需 API Key，费用未确认；自托管涉 Docker；Windows 原生兼容未确认。 | 可为知识库、自动化补网页采集与搜索；需核对现有爬取、搜索及 MCP 配置。 |
+| 5 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 763 | 78566 | 跨Reddit、X、YouTube等平台检索近期话题并合成来源摘要 | 可观望：可通过Agent Skills接入Codex/Claude Code，补充外部社区检索；但核心是社交平台舆情，办公文档与工程审查收益间接，多源密钥增加配置成本。 | 依赖npx/Node与Python；免费源可零配置，X/YouTube/TikTok/Perplexity等需自备密钥或付费；Windows原生兼容未明确确认。 | 与Codex/Claude Code/Pi Agent的技能或插件生态重叠；补充外部实时检索，需核对已有研究流程。 |
+| 6 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 741 | 19872 | 本地AI长视频自动切片并生成字幕、封面和发布文案 | 不建议配置：面向播客、直播、游戏等视频再创作，与办公文档、工程审查、知识库和通用自动化关联弱；除非有短视频内容运营需求。 | Windows 10/11 x64安装包，内置Python/FFmpeg；可用本地Ollama/Whisper或云API，硬件要求未确认。 | 提供MCP与Agent Skill，和Codex/Claude Code集成方式有重叠，但媒体剪辑用途不同；需核对现有视频处理链。 |
+| 7 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 683 | 76697 | 为代码代理生成自包含HTML/SVG架构与信息图。 | 值得配置：适合办公文档、工程评审和知识库中的架构图、流程图输出，且明确支持Codex、Claude Code和Pi，接入成本较低。 | 需Node/npx与对应代理宿主；Windows无开发者模式时符号链接回退为复制；模型调用费用取决于宿主；其他依赖未确认。 | 补充文档与工程评审的可视化输出；与现有代理技能或绘图流程可能重叠，需核对。 |
+| 8 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | 681 | 74048 | 从零训练64M小语言模型的教学型PyTorch项目。 | 不建议配置：核心是LLM教学复现，64M模型难支撑办公文档与工程审查；需GPU训练，投入与当前自动化目标不匹配。 | 需Python/PyTorch及NVIDIA GPU，README示例为3090；Windows原生/WSL兼容性未确认；训练耗时与成本随配置变化。 | 与现有代理工具无直接互补；如无模型训练实验需求则重复度低，需核对已有实验环境。 |
+| 9 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 657 | 314003 | 为Claude Code和Codex注入规划、测试、审查、记忆与安全钩子的代理工作流系统 | 可观望：工程审查与自动化匹配度高，但会改写代理钩子并引入大量技能，建议先在隔离项目核对现有配置与安全影响。 | Windows可经PowerShell安装；需Node.js 18+、Git、Claude Code 2.1+或Codex插件路径；Pro私有仓库19美元/席位/月；模型API费用与硬件未确认。 | 与Claude Code/Codex现有技能、钩子和记忆配置可能重叠，需核对已有配置后再决定。 |
+| 10 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | 571 | 15055 | 为Stitch MCP提供设计生成、代码转设计和React组件等代理技能 | 不建议配置：偏向UI设计与前端生成，与办公文档、工程审查、知识库主线关联弱，且需额外配置Stitch MCP及凭据。 | 需配置Stitch MCP服务器和相应凭据；安装依赖Node/npx；Windows/WSL兼容性、硬件及Stitch服务收费与配额未确认。 | 与Codex/Claude Code技能机制重叠；仅在前端设计场景补充，需核对现有设计工具链。 |
 
 在 Codex 里问：今天有哪些值得配置的 AI 仓库？或：评估第 3 个仓库是否适合我的电脑。由你决定哪些要配置。
 
 ## 证据与采集范围
-- [elementalsouls/Claude-BugHunter README](https://github.com/elementalsouls/Claude-BugHunter#readme)；最近推送 2026-11-29T23:47:10Z；许可证 MIT
+- [elementalsouls/Claude-BugHunter README](https://github.com/elementalsouls/Claude-BugHunter#readme)；最近推送 2026-12-01T04:35:35Z；许可证 MIT
 - [obra/superpowers README](https://github.com/obra/superpowers#readme)；最近推送 2026-11-28T05:13:56Z；许可证 MIT
-- [mjmirza/app-store-compliance README](https://github.com/mjmirza/app-store-compliance#readme)；最近推送 2026-11-30T02:06:54Z；许可证 NOASSERTION
-- [firecrawl/firecrawl README](https://github.com/firecrawl/firecrawl#readme)；最近推送 2026-11-29T19:41:16Z；许可证 AGPL-3.0
 - [DietrichGebert/ponytail README](https://github.com/DietrichGebert/ponytail#readme)；最近推送 2026-11-22T02:31:58Z；许可证 MIT
-- [zhouxiaoka/autoclip README](https://github.com/zhouxiaoka/autoclip#readme)；最近推送 2026-11-30T02:39:06Z；许可证 MIT
-- [mvanhorn/last30days-skill README](https://github.com/mvanhorn/last30days-skill#readme)；最近推送 2026-11-29T18:42:50Z；许可证 MIT
-- [affaan-m/ECC README](https://github.com/affaan-m/ECC#readme)；最近推送 2026-11-23T04:55:48Z；许可证 MIT
-- [cathrynlavery/diagram-design README](https://github.com/cathrynlavery/diagram-design#readme)；最近推送 2026-11-26T19:48:58Z；许可证 MIT
+- [firecrawl/firecrawl README](https://github.com/firecrawl/firecrawl#readme)；最近推送 2026-12-01T08:49:56Z；许可证 AGPL-3.0
+- [mvanhorn/last30days-skill README](https://github.com/mvanhorn/last30days-skill#readme)；最近推送 2026-12-01T06:40:45Z；许可证 MIT
+- [zhouxiaoka/autoclip README](https://github.com/zhouxiaoka/autoclip#readme)；最近推送 2026-12-01T09:23:30Z；许可证 MIT
+- [cathrynlavery/diagram-design README](https://github.com/cathrynlavery/diagram-design#readme)；最近推送 2026-12-01T10:20:46Z；许可证 MIT
 - [jingyaogong/minimind README](https://github.com/jingyaogong/minimind#readme)；最近推送 2026-11-26T08:55:11Z；许可证 Apache-2.0
+- [affaan-m/ECC README](https://github.com/affaan-m/ECC#readme)；最近推送 2026-11-30T04:56:54Z；许可证 MIT
+- [google-labs-code/stitch-skills README](https://github.com/google-labs-code/stitch-skills#readme)；最近推送 2026-12-01T01:46:15Z；许可证 Apache-2.0
 - [Trending 来源](https://github.com/trending/?since=daily)
 - [Trending 来源](https://github.com/trending/python?since=daily)
 - [Trending 来源](https://github.com/trending/typescript?since=daily)
