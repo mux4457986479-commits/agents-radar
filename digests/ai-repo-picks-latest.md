@@ -1,34 +1,34 @@
-# 值得配置吗？AI 仓库每日 Top 10 · 2026-12-06
+# 值得配置吗？AI 仓库每日 Top 10 · 2026-12-07
 
-采集时间：2026-12-06T03:14:04.952Z。每日综合榜及 9 个语言榜采样，AI 相关性依据仓库介绍及 topics；去重后按今日新增 Stars 降序取前十。
+采集时间：2026-12-07T03:25:56.128Z。每日综合榜及 9 个语言榜采样，AI 相关性依据仓库介绍及 topics；去重后按今日新增 Stars 降序取前十。
 排序依据为 GitHub Trending 报告的今日新增 Stars；不是总 Stars，也不是全 GitHub 的穷尽排名。建议是基于 README 的初评，未经本机安装验证。
 
 | 排名 | 仓库 | 今日新增 Stars | 总 Stars | 功能简介 | 是否值得配置 | Windows / 成本与前置条件 | 与现有工具的关系 |
 | ---: | :--- | ---: | ---: | :--- | :--- | :--- | :--- |
-| 1 | [stablyai/orca](https://github.com/stablyai/orca) | 1858 | 158450 | 智能体编排桌面 IDE，支持 Codex/Claude Code、并行工作树与差异审查。 | 值得配置：你已用 Codex/Claude Code，且关注工程审查和自动化；Windows 原生版便于评估并行工作树、机器人编排与差异反馈，但要先核查接入权限和密钥管理。 | Windows 原生桌面版；需自备 Codex/Claude Code 等账号或订阅，实际费用取决于接入服务且未确认；硬件要求未确认；代码许可证为 MIT。 | 与 Codex/Claude Code 的终端编排有重叠；补充多工作树、AI 差异审查、Slack/GitHub 机器人，需核对已有配置。 |
-| 2 | [thesysdev/openui](https://github.com/thesysdev/openui) | 964 | 18325 | 生成式 UI 框架，用组件库约束模型并流式渲染为应用界面。 | 不建议配置：它是前端开发库而非可直接使用的办公或知识库助手；只有在自建 Copilot/聊天界面时才相关，现有工具链下投入产出偏低。 | 需 Node/npm 和 React/Vue/Svelte/Angular 前端工程；Windows 兼容性、硬件与模型 API 费用未确认；未说明 WSL/Docker 依赖。 | 与现有 Codex/Claude Code 终端工作流基本不重叠；仅自建生成式 UI 前端时补充，需核对已有开发栈。 |
-| 3 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | 804 | 52101 | 本地运行大模型并提供兼容 API 的桌面推理工具 | 可观望：可直接接入 Codex、Claude Code 等，但需匹配 GPU 与显存；若已有稳定云端 API，收益取决于离线与隐私需求。 | Windows 原生安装包；需兼容 NVIDIA/AMD 等 GPU，并按模型准备约 6–32GiB 显存，模型另行下载；CPU-only 与具体系统版本未确认。 | 与现有 Codex/Claude Code/DeepSeek 是模型供给关系；需核对已有本地推理或 API 网关配置。 |
-| 4 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 756 | 123580 | 本地语音克隆、转写、配音与有声书制作工具 | 可观望：可补充会议转写、文档朗读和音视频自动化，但非当前办公审查核心；AGPL 与本地模型体积需先评估。 | Windows 10/11 x64 安装包；可选 NVIDIA CUDA、AMD ROCm 或 CPU，模型需下载，CPU 较慢；AGPL-3.0；最低硬件未确认。 | 补充音频转写与配音，可衔接办公文档和知识库；需核对现有转写、TTS 或音频自动化流程。 |
-| 5 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 641 | 125469 | 金融投研终端代理，支持多模型、来源标注与报告导出。 | 不建议配置：用户主线是办公文档、工程审查、知识库和自动化，此项目聚焦证券投研；需另接模型或数据API，费用与Windows兼容未确认。 | Node/npm或安装脚本；需Tauric或OpenAI/Anthropic/DeepSeek等API密钥，可接Ollama/vLLM；Windows原生支持未确认，可能需WSL，硬件未确认。 | 通用模型调用和终端代理可能与现有工具重叠，金融投研为补充，需核对已有配置。 |
-| 6 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 570 | 317189 | 为编码代理加装技能、记忆、审查与 hooks 的工作流系统。 | 可观望：与 Codex/Claude Code 和工程审查/自动化直接相关，但会写入插件与 hooks，需先核对现有配置并审查来源，宜小范围试用。 | Node 18+、Git；Claude Code插件需2.1+；Windows有PowerShell步骤；会写入插件和hooks；Pro私有仓库19美元/座/月起，开源核心免费；未确认需WSL/Docker。 | 与 Codex/Claude Code 的插件、hooks、技能可能重叠；Pi Agent/DeepSeek 适配未确认，需核对配置。 |
-| 7 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 558 | 159476 | 为编码代理提供 UI/UX 设计系统生成与前端设计规则。 | 可观望：用户重点是办公文档、工程审查、知识库与自动化；该技能偏前端界面设计，关联有限。虽支持 Codex/Claude Code，但 Windows 原生兼容未确认，需核对现有技能配置。 | 需 Python 3.x；通过 npm 安装 CLI 或按代理插件安装；Windows 原生兼容性未确认；未见 API 收费证据。 | 与 Codex/Claude Code 的技能机制可能重叠，需核对已有配置；对工程审查、文档自动化补充有限。 |
-| 8 | [obra/superpowers](https://github.com/obra/superpowers) | 531 | 333384 | 给编码代理注入需求澄清、计划、TDD 和子代理协作流程。 | 可观望：明确支持 Codex、Claude Code 与 Pi，可补充自动化开发与审查流程；但核心是软件开发方法论，对办公文档和知识库无直接能力，且会改变代理默认行为，建议先小范围试用。 | 需在对应代理中分别安装插件或包；Pi 有安装命令；无额外硬件或 API 收费证据；Windows 原生兼容性未确认，需核对 Git/worktree 等依赖。 | 与现有 Codex、Claude Code、Pi 的工作流和技能配置可能重叠，需核对；补充多代理规划与审查流程。 |
-| 9 | [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) | 512 | 5784 | 用 Rust 代码和 AI 代理渲染视频的框架 | 可观望：与办公文档、工程审查和知识库关联弱；仅在需要自动生成演示或汇报视频时值得投入环境配置。 | Windows 原生需 Rust、LLVM、FFmpeg 9 共享 DLL；示例工程排除 Windows，实际兼容性需验证；硬件与 API 费用未确认。 | 与现有编码代理无直接重叠；可补充自动化视频产出，需核对已有媒体工具链。 |
-| 10 | [Infisical/infisical](https://github.com/Infisical/infisical) | 499 | 32026 | 开源密钥、证书与 AI 代理访问管理平台 | 可观望：可集中管理多个代理的 API 密钥并扫描泄露，但偏团队安全基础设施，个人本地部署需评估运维成本。 | 本地自托管需 Git、Docker 及 PostgreSQL 等依赖；云服务收费和 Windows 原生支持未确认。 | 与现有工具无直接重叠；若已有凭据管理或环境变量方案，需核对避免重复。 |
+| 1 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | 1170 | 54304 | 本地运行大模型并暴露 OpenAI/Anthropic 兼容 API 的桌面与终端工具。 | 可观望：有足够显存/内存时可作 Codex、Claude Code、Pi Agent 的本地后端，降低 API 依赖；模型质量与硬件适配需实测。 | Windows 有桌面安装包；需兼容 GPU 与足够显存/内存，模型另下载；本地推理无 API 费，最低硬件与质量未确认。 | 可作 Codex、Claude Code、Pi Agent 的本地模型后端；需核对已有 API 与本地推理配置。 |
+| 2 | [thesysdev/openui](https://github.com/thesysdev/openui) | 1056 | 19472 | 生成式 UI 框架，用紧凑标记让模型流式生成并渲染界面。 | 不建议配置：主要用于前端生成式界面；办公文档、工程审查、知识库和自动化缺少直接落地，除非要自建交互式报告或看板。 | 需 Node/npm 及 React/Vue/Svelte/Angular 前端工程；模型 API 费用未确认；Windows 兼容性未单列说明。 | 与现有编码代理不直接重叠；若做代理结果可视化，可补充 Pi Agent/Claude Code 展示层。 |
+| 3 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | 736 | 77825 | 统一代理并路由多种编码代理与模型提供商。 | 可观望：能统一接入Codex、Claude Code、Pi和DeepSeek，但免费额度依赖各提供商条款，且增加本地代理与密钥管理复杂度，需先评估稳定性与合规。 | Windows可用PowerShell安装脚本；README标注Python 3.14/uv；需配置各提供商API Key或账号，是否免费及限额未确认；本地代理鉴权未确认。 | 与现有Codex、Claude Code、Pi、DeepSeek接入重叠，需核对已有配置；可补充多提供商回退与统一入口。 |
+| 4 | [Infisical/infisical](https://github.com/Infisical/infisical) | 702 | 32655 | 开源密钥、证书、特权访问与AI代理访问管理平台。 | 可观望：适合集中管理多工具API密钥和自动化凭据，但个人本地场景部署与维护成本较高，办公文档和知识库无直接增益。 | 自托管需Git与Docker，Windows需Docker环境；本地运行访问localhost:80；云服务收费与硬件要求未确认。 | 与系统凭据管理、环境变量和现有密钥流程可能重叠，需核对；对多代理API密钥集中管控是补充。 |
+| 5 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 606 | 159988 | 为 AI 编程助手提供 UI/UX 设计建议与交付检查清单的技能包。 | 可观望：用户偏办公文档、工程审查与知识库自动化，UI/UX 设计收益有限；仅在做前端原型或界面输出时值得试用。 | 需 Python 3.x 与 npm；Windows 兼容细节未确认；AI 调用是否另收费未确认。 | 可与 Codex/Claude Code 技能机制配合，需核对已有技能；与办公文档、审查和知识库流程互补性低。 |
+| 6 | [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) | 480 | 6112 | 用 Rust 代码和 SVG 合成视频，并提供实时预览与快速渲染的框架。 | 不建议配置：面向程序化视频和动效制作，与办公文档、工程审查、知识库自动化关联弱；除非需要批量生成演示视频。 | Windows 原生需 FFmpeg 9.0 共享库与 LLVM；需 Rust，编辑器需 Node；WSL/Docker 和硬件要求未确认。 | 与现有文档/自动化流程重叠低，可作为视频输出补充，需核对是否已有视频工具。 |
+| 7 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 476 | 81724 | 本地运行与微调大模型的桌面工具，可给 Claude Code 等 Agent 提供本地模型接口。 | 可观望：能把本地模型接入 Codex、Claude Code、Pi，但重点在训练与推理，需较强 GPU；对文档、审查流程的直接增益有限，先用现成 API 更快。 | 有 Windows 原生 exe/winget，也支持 WSL、Docker；微调需独立 GPU 和足够显存，具体门槛未确认；模型权重与 API 费用未确认。 | 与现有 Codex、Claude Code 的模型后端可能重叠，仅在需要离线或私有模型时作为补充，需核对已有本地推理配置。 |
+| 8 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 416 | 137960 | C/C++ 编写的本地大模型推理引擎，含命令行工具和 OpenAI 兼容服务端。 | 可观望：可作私有知识库和文档处理的本地推理底座，无 API 调用费；但需自备模型、自行调参，是底层组件而非办公成品。 | 提供 Windows 预编译包、winget、Docker 及源码构建；CPU 可跑，GPU 加速取决于显卡，显存与速度未确认；模型文件需自行下载。 | 可能与 Unsloth 等本地推理后端重叠，需核对已有配置；与云端 Codex、Claude Code 属互补关系。 |
+| 9 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 405 | 61400 | 让编码代理通过 MCP 或 CLI 控制并调试 Chrome 浏览器。 | 可观望：仅在网页自动化、前端调试或性能审查有明确需求时配置；默认遥测及浏览器数据暴露需评估。 | Node.js LTS、Chrome 稳定版、npm；Windows 原生兼容未明确，WSL/Docker 未确认；未见模型 API 收费。 | 补充浏览器自动化与前端调试；与 Codex、Claude Code 现有网页能力需核对。 |
+| 10 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | 357 | 3621 | 可自托管的 WhatsApp 客服 CRM 模板，含共享收件箱与自动化。 | 不建议配置：除非明确做 WhatsApp 客服，否则与办公文档、工程审查及通用知识库目标偏离；还需维护 Supabase/Meta 配置。 | Node.js/Next.js、Supabase、WhatsApp Business Cloud API 凭证；Docker 可选；Meta 与 AI API 可能收费；Windows 兼容未确认。 | 知识库与自动化仅限 WhatsApp 场景；与现有通用知识库/自动化工具需核对。 |
 
 在 Codex 里问：今天有哪些值得配置的 AI 仓库？或：评估第 3 个仓库是否适合我的电脑。由你决定哪些要配置。
 
 ## 证据与采集范围
-- [stablyai/orca README](https://github.com/stablyai/orca#readme)；最近推送 2026-12-06T03:12:26Z；许可证 MIT
-- [thesysdev/openui README](https://github.com/thesysdev/openui#readme)；最近推送 2026-12-05T23:37:17Z；许可证 MIT
 - [Niko1221/Strata README](https://github.com/Niko1221/Strata#readme)；最近推送 2026-12-05T21:13:44Z；许可证 MIT
-- [debpalash/VoiceStudio README](https://github.com/debpalash/VoiceStudio#readme)；最近推送 2026-12-06T03:05:00Z；许可证 AGPL-3.0
-- [TauricResearch/TradingAgents README](https://github.com/TauricResearch/TradingAgents#readme)；最近推送 2026-12-04T19:03:17Z；许可证 Apache-2.0
-- [affaan-m/ECC README](https://github.com/affaan-m/ECC#readme)；最近推送 2026-12-01T22:33:12Z；许可证 MIT
-- [nextlevelbuilder/ui-ux-pro-max-skill README](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#readme)；最近推送 2026-12-05T13:06:21Z；许可证 MIT
-- [obra/superpowers README](https://github.com/obra/superpowers#readme)；最近推送 2026-11-28T05:13:56Z；许可证 MIT
-- [dmtrKovalenko/fframes README](https://github.com/dmtrKovalenko/fframes#readme)；最近推送 2026-12-05T15:51:08Z；许可证 MIT
-- [Infisical/infisical README](https://github.com/Infisical/infisical#readme)；最近推送 2026-12-06T03:03:24Z；许可证 NOASSERTION
+- [thesysdev/openui README](https://github.com/thesysdev/openui#readme)；最近推送 2026-12-07T02:49:40Z；许可证 MIT
+- [Alishahryar1/free-claude-code README](https://github.com/Alishahryar1/free-claude-code#readme)；最近推送 2026-12-07T02:51:36Z；许可证 NOASSERTION
+- [Infisical/infisical README](https://github.com/Infisical/infisical#readme)；最近推送 2026-12-06T20:14:25Z；许可证 NOASSERTION
+- [nextlevelbuilder/ui-ux-pro-max-skill README](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#readme)；最近推送 2026-12-06T13:04:29Z；许可证 MIT
+- [dmtrKovalenko/fframes README](https://github.com/dmtrKovalenko/fframes#readme)；最近推送 2026-12-07T02:56:32Z；许可证 MIT
+- [unslothai/unsloth README](https://github.com/unslothai/unsloth#readme)；最近推送 2026-12-07T03:23:16Z；许可证 Apache-2.0
+- [ggml-org/llama.cpp README](https://github.com/ggml-org/llama.cpp#readme)；最近推送 2026-12-07T03:08:47Z；许可证 MIT
+- [ChromeDevTools/chrome-devtools-mcp README](https://github.com/ChromeDevTools/chrome-devtools-mcp#readme)；最近推送 2026-12-03T15:55:33Z；许可证 Apache-2.0
+- [ArnasDon/wacrm README](https://github.com/ArnasDon/wacrm#readme)；最近推送 2026-12-04T13:25:11Z；许可证 MIT
 - [Trending 来源](https://github.com/trending/?since=daily)
 - [Trending 来源](https://github.com/trending/python?since=daily)
 - [Trending 来源](https://github.com/trending/typescript?since=daily)
