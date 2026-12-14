@@ -1,34 +1,34 @@
-# 值得配置吗？AI 仓库每日 Top 10 · 2026-12-13
+# 值得配置吗？AI 仓库每日 Top 10 · 2026-12-14
 
-采集时间：2026-12-13T09:39:36.712Z。每日综合榜及 9 个语言榜采样，AI 相关性依据仓库介绍及 topics；去重后按今日新增 Stars 降序取前十。
+采集时间：2026-12-14T09:59:44.464Z。每日综合榜及 9 个语言榜采样，AI 相关性依据仓库介绍及 topics；去重后按今日新增 Stars 降序取前十。
 排序依据为 GitHub Trending 报告的今日新增 Stars；不是总 Stars，也不是全 GitHub 的穷尽排名。建议是基于 README 的初评，未经本机安装验证。
 
 | 排名 | 仓库 | 今日新增 Stars | 总 Stars | 功能简介 | 是否值得配置 | Windows / 成本与前置条件 | 与现有工具的关系 |
 | ---: | :--- | ---: | ---: | :--- | :--- | :--- | :--- |
-| 1 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | 1274 | 38281 | 本地插件，将工具输出存入 SQLite 索引并按需检索，减少编码代理上下文占用。 | 值得配置：你常用 Codex、Claude Code、Pi，工程审查和长日志检索会受益；但需先验证 Windows 下 Git Bash、Node 24.15 与 hook 冲突。 | Node≥24.15、npm；Windows 需 Git for Windows/Git Bash；本地 SQLite；插件宣称免费，Gateway 另订阅；许可证 ELv2，安全未独立确认。 | 与各代理自带上下文压缩/搜索有交集，需核对已有 hook、MCP 和知识库插件配置。 |
-| 2 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 1109 | 211045 | 面向编码代理的精简开发技能，提供少写代码、审查、审计和任务到 PR 流程。 | 可观望：工程审查与自动化有契合，但基准主要来自 Claude Code，且偏代码生成；建议先在 Codex/Pi 与 Windows 流程小范围试跑。 | Claude Code/Codex 插件，或其他代理复制 AGENTS.md/技能；未给出额外运行时/硬件要求；沿用代理自身计费；Windows 兼容未确认。 | 与 Codex/Claude Code 自带代码审查和技能机制重叠，需核对已有规则、hook 与工作流。 |
-| 3 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 1090 | 39654 | 自主渗透测试多代理平台，发现绑定请求响应证据。 | 不建议配置：面向授权渗透测试，需Docker、PostgreSQL和LLM，权限与误操作风险高，与办公文档、工程审查主线关联弱。 | Docker Desktop/WSL或Linux；PostgreSQL 16+；LLM API/兼容端点或Ollama；Windows需Docker Desktop overlay；硬件未确认。 | 与现有代码/审查代理无直接重叠；仅安全测试场景补充，需核对授权与隔离。 |
-| 4 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | 1058 | 72149 | 面向代理的长期记忆系统，支持保留、召回与反思。 | 可观望：可为支持MCP的编码代理补充跨会话记忆；会新增服务与LLM成本，需先核对现有知识库和记忆方案。 | Windows x86_64可用Docker或pip；内置或外置PostgreSQL；需LLM API或本地Ollama/LM Studio；费用与硬件未确认。 | 补充代理长期记忆；与知识库/RAG可能重叠，需核对现有配置，不宜替代文档库。 |
-| 5 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | 927 | 24214 | 多平台聊天机器人平台，支持知识库、工作流与插件编排 | 可观望：主线是聊天平台客服与社群自动化，不直接覆盖办公文档和工程审查；除非团队用飞书、企微等承载知识库与流程。 | Windows PowerShell 原生安装或 Docker；Python 可自动配置；模型可选云 API 或 Ollama，费用与硬件未确认。 | 与现有 Agent、DeepSeek 在知识库和自动化上可能重叠，需核对已有 IM 与编排配置。 |
-| 6 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 607 | 93737 | 全球新闻、地缘与市场实时监控仪表盘，提供 API 和 MCP | 不建议配置：偏 OSINT 与行情监控，和办公文档、工程审查、知识库主线关联弱；仅在有持续资讯监控需求时再评估。 | Windows 桌面版、npx 终端版或 Docker 自托管；开发需 Node.js 24；部分数据源需凭据，API 费用未确认。 | 其 MCP 可补充现有 Agent 的实时资讯，但需核对是否已有监控或资讯来源。 |
-| 7 | [obra/superpowers](https://github.com/obra/superpowers) | 469 | 337022 | 面向编码代理的可组合技能与软件开发流程框架。 | 值得配置：与 Codex、Claude Code、Pi 集成路径明确，可补充规划、TDD 和子代理评审；但流程较重，Windows 原生兼容未确认，先小范围试用。 | MIT；需在 Codex、Claude Code、Pi 分别安装插件或包；Windows 原生支持未确认；无独立硬件或 API 收费证据。 | 与现有 Codex、Claude Code、Pi 的规划及技能机制可能重叠，需核对已有配置。 |
-| 8 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 342 | 271313 | 跨平台自改进 AI 代理，含记忆、定时任务与消息网关。 | 可观望：额外代理运行时提供记忆、定时与消息网关，但安装维护面大，且与现有代理重叠，建议隔离试用并核实许可与安全。 | README 称 Windows 原生支持；需 Python 3.14、Node、npm 等与模型 API/订阅；硬件未确认；仓库 license 为 NOASSERTION（README 标 MIT），需核实。 | 与 Codex、Claude Code、Pi 的代理、记忆和自动化能力重叠，需核对现有配置。 |
-| 9 | [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | 320 | 23686 | Agent Skills 合集：多模型协作、目标编写、文档记忆对齐、磁盘分析与资讯查询。 | 值得配置：Codex、Claude Code 与 Pi 等可直接加载；agent-cast 和 leader 贴合多模型审查与自动化，neat-freak 可辅助知识库/文档一致性；建议按需选装而非整包。 | 技能依赖 Agent 的文件/联网权限；agent-cast 需 Python 3.9+，README 称 Windows 可用；底层模型/订阅及外部资讯服务费用未确认。 | agent-cast 与现有 Codex/Claude Code/DeepSeek/Pi 的手动多模型切换重叠；leader、neat-freak 可补充目标自动化与文档/记忆维护。 |
-| 10 | [weave-os/router](https://github.com/weave-os/router) | 293 | 6403 | 按请求自动选择模型的 API 路由代理，兼容 Claude Code、Codex 等。 | 可观望：统一多模型入口和降本有吸引力，但会改写 Codex/Claude Code 配置并依赖外部路由；对办公文档、工程审查的收益不直接，宜先小范围验证。 | 托管版需 Node 18+、路由密钥及上游 API 费用；自托管需 Docker、Go 1.26、Postgres 与提供商密钥；Windows 原生支持未确认。 | 与现有 Codex/Claude Code/Pi 的多模型调用有重叠；可在 API 层统一路由，但需核对当前订阅、密钥和代理配置。 |
+| 1 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 2731 | 102432 | 用HTML/JS制作并渲染MP4的AI视频编辑器，含智能体技能。 | 可观望：用户重点是文档、工程审查、知识库与自动化；视频制作仅边缘相关，除非需把文档或网页生成演示视频，否则配置收益低。 | README称Windows有桌面应用；CLI需Node.js≥22.19，可通过npx安装；在线Studio需HeyGen账号/额度，Pro $25/月；硬件与模型API费用未确认。 | 可与Claude Code/Codex技能集成，但与现有办公、审查、知识库流程重叠少；视频能力需核对是否已有工具。 |
+| 2 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 1316 | 212728 | 约束编码智能体少写代码，并提供代码审查、审计与任务到PR技能。 | 可观望：直接支持Claude Code和Codex，可补充代码精简、审查与自动化；但效果多为自报基准，建议先在非关键仓库试用，确认不干扰现有规则。 | Claude Code/Codex可用插件或AGENTS.md/SKILL.md接入；Codex需信任两个生命周期钩子；Windows兼容与Node版本未明确；API费用取决于所用智能体。 | 与Claude Code/Codex自带审查及既有规则可能重叠；作为代码审查与任务自动化补充，需核对现有技能配置。 |
+| 3 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 1170 | 40862 | 自托管多智能体自主渗透测试平台，记录证据并支持审批。 | 不建议配置：面向授权渗透测试与红队，与办公/工程审查/知识库主场景偏离；Docker+PostgreSQL+LLM 配置重，Windows 需额外 overlay，安全合规需评估。 | 需 Docker Compose、PostgreSQL 16+、LLM API 或本地 Ollama；Windows 需 Docker Desktop 叠加 compose 文件，或 WSL2 原生文件系统；硬件与 API 费用未确认。 | 与现用 Codex/Claude Code/Pi 的自动化执行可能部分重叠，但方向是渗透测试；需核对已有安全测试流程。 |
+| 4 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | 1059 | 39761 | 本地插件将 agent 工具输出存入沙箱与 SQLite 索引，减少上下文占用。 | 可观望：支持用户已有的 Claude Code、Codex、Pi，能压缩工具输出上下文；但需 Node 24.15+ 与 Git Bash，hook/MCP 信任及与现有配置冲突需核验。 | Node 24.15.0+；Windows 原生需 Git for Windows/Git Bash；本地 SQLite；MCP/hook 接入；README 称插件本体免费，Gateway 另购，其他 API 费用未确认。 | 与现用 Codex/Claude Code/Pi 的上下文管理、MCP 插件可能重叠；需核对已装插件与 hook 配置。 |
+| 5 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 863 | 109936 | 把想法、代码库或 PR 转成交互式架构图与单页说明的 Agent Skill。 | 值得配置：你在 Codex/Claude Code 中做工程审查，可用它把流程、依赖与 PR 变更转成可交互图和诊断，补充文字审查；Pi Agent 兼容未确认。 | Windows 原生可经 npx/skills 安装；需 Node.js，通用版本未确认；DeepSeek 集成为社区插件。更新检查联网可关闭，硬件与费用未确认。 | 与 Mermaid、绘图及代码分析工具部分重叠；需核对现有审查与知识库流程，可作可视化补充。 |
+| 6 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | 804 | 72823 | 面向智能体的长期记忆服务，支持保留、检索与反思。 | 可观望：可为跨 Codex/Claude Code 的知识库与自动化补长期记忆，但需常驻服务、模型调用与数据治理；实际集成和收益需先验证。 | Windows 可用 Docker 或 pip；需 LLM 提供方/API Key 或本地模型，可能产生费用；内存、存储和端口要求未确认。 | 与现有知识库、RAG 或记忆方案可能重叠；需核对已有配置，宜作为跨代理记忆层补充。 |
+| 7 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | 798 | 24622 | 多平台聊天机器人与工作流平台，支持知识库、插件和模型接入。 | 可观望：可把知识库与自动化放到微信、飞书、钉钉等聊天入口，但你的核心是本地文档审查与编码代理，匹配度有限，宜先小范围验证。 | Windows 有桌面测试版，也支持 PowerShell 或 Docker 自托管；需模型 API（收费未确认）或本地 Ollama，硬件未确认。 | 与知识库、自动化有交叉，需核对已有聊天机器人、Dify/n8n 或 Ollama 配置。 |
+| 8 | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 693 | 175306 | 面向编码代理的角色化提示词库，可安装到 Codex、Claude Code 等工具。 | 可观望：含代码审查、技术写作等角色，可低成本补充工程审查提示；但本质是提示词集合，实际质量与维护需试用验证。 | 提供 Windows 桌面应用；脚本安装偏 Shell，Windows 可能需 Git Bash/WSL。本身不含模型，依赖已有代理或 API，硬件未确认。 | 与 Codex、Claude Code 的代理/提示词配置重叠，需核对已有审查流程与规则。 |
+| 9 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 604 | 94580 | 实时全球新闻与地缘风险仪表盘，含MCP服务 | 可观望：与办公文档、工程审查和知识库关联弱；若需地缘或市场风险监控，或让代理查询其MCP数据，可小范围试用。 | 提供Windows安装包；自托管需Docker或Node 24；API密钥可选；硬件要求未确认。 | 与现有Codex、Claude Code等无直接重叠；MCP数据源需核对已有情报或资讯配置。 |
+| 10 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 576 | 271940 | 可自托管的通用AI代理，支持记忆、技能和定时任务 | 可观望：补充跨会话记忆、消息网关和定时自动化，但与Codex、Claude Code、Pi Agent职责重叠；宜先核对现有代理与模型配置。 | Windows原生PowerShell安装或WSL2；自动装Python、Node等；需模型API或订阅；许可证标识不一致，硬件未确认。 | 与Codex、Claude Code、Pi Agent在代理运行和编码助手方面重叠；新增定时任务与记忆需核实现有方案。 |
 
 在 Codex 里问：今天有哪些值得配置的 AI 仓库？或：评估第 3 个仓库是否适合我的电脑。由你决定哪些要配置。
 
 ## 证据与采集范围
-- [mksglu/context-mode README](https://github.com/mksglu/context-mode#readme)；最近推送 2026-12-13T03:33:21Z；许可证 NOASSERTION
-- [DietrichGebert/ponytail README](https://github.com/DietrichGebert/ponytail#readme)；最近推送 2026-12-13T04:58:39Z；许可证 MIT
-- [BaaRai/ARTEX README](https://github.com/BaaRai/ARTEX#readme)；最近推送 2026-12-13T07:36:28Z；许可证 AGPL-3.0
-- [hindsightai/hindsight README](https://github.com/hindsightai/hindsight#readme)；最近推送 2026-12-12T22:29:35Z；许可证 MIT
-- [langbot-app/LangBot README](https://github.com/langbot-app/LangBot#readme)；最近推送 2026-12-13T09:34:31Z；许可证 Apache-2.0
-- [koala73/worldmonitor README](https://github.com/koala73/worldmonitor#readme)；最近推送 2026-12-13T08:46:30Z；许可证 AGPL-3.0
-- [obra/superpowers README](https://github.com/obra/superpowers#readme)；最近推送 2026-12-12T00:33:23Z；许可证 MIT
-- [NousResearch/hermes-agent README](https://github.com/NousResearch/hermes-agent#readme)；最近推送 2026-12-13T09:38:03Z；许可证 NOASSERTION
-- [KKKKhazix/khazix-skills README](https://github.com/KKKKhazix/khazix-skills#readme)；最近推送 2026-12-09T21:52:01Z；许可证 MIT
-- [weave-os/router README](https://github.com/weave-os/router#readme)；最近推送 2026-12-13T07:29:47Z；许可证 Apache-2.0
+- [heygen-com/hyperframes README](https://github.com/heygen-com/hyperframes#readme)；最近推送 2026-12-14T09:57:14Z；许可证 Apache-2.0
+- [DietrichGebert/ponytail README](https://github.com/DietrichGebert/ponytail#readme)；最近推送 2026-12-14T09:57:01Z；许可证 MIT
+- [BaaRai/ARTEX README](https://github.com/BaaRai/ARTEX#readme)；最近推送 2026-12-14T01:19:45Z；许可证 AGPL-3.0
+- [mksglu/context-mode README](https://github.com/mksglu/context-mode#readme)；最近推送 2026-12-14T03:35:38Z；许可证 NOASSERTION
+- [tt-a1i/archify README](https://github.com/tt-a1i/archify#readme)；最近推送 2026-12-14T05:25:36Z；许可证 Apache-2.0
+- [hindsightai/hindsight README](https://github.com/hindsightai/hindsight#readme)；最近推送 2026-12-14T09:24:54Z；许可证 MIT
+- [langbot-app/LangBot README](https://github.com/langbot-app/LangBot#readme)；最近推送 2026-12-14T09:01:18Z；许可证 Apache-2.0
+- [msitarzewski/agency-agents README](https://github.com/msitarzewski/agency-agents#readme)；最近推送 2026-12-03T17:06:38Z；许可证 MIT
+- [koala73/worldmonitor README](https://github.com/koala73/worldmonitor#readme)；最近推送 2026-12-14T09:52:58Z；许可证 AGPL-3.0
+- [NousResearch/hermes-agent README](https://github.com/NousResearch/hermes-agent#readme)；最近推送 2026-12-14T09:56:50Z；许可证 NOASSERTION
 - [Trending 来源](https://github.com/trending/?since=daily)
 - [Trending 来源](https://github.com/trending/python?since=daily)
 - [Trending 来源](https://github.com/trending/typescript?since=daily)
