@@ -1,34 +1,34 @@
-# 值得配置吗？AI 仓库每日 Top 10 · 2026-12-16
+# 值得配置吗？AI 仓库每日 Top 10 · 2026-12-17
 
-采集时间：2026-12-16T09:50:06.014Z。每日综合榜及 9 个语言榜采样，AI 相关性依据仓库介绍及 topics；去重后按今日新增 Stars 降序取前十。
+采集时间：2026-12-17T02:22:24.162Z。每日综合榜及 9 个语言榜采样，AI 相关性依据仓库介绍及 topics；去重后按今日新增 Stars 降序取前十。
 排序依据为 GitHub Trending 报告的今日新增 Stars；不是总 Stars，也不是全 GitHub 的穷尽排名。建议是基于 README 的初评，未经本机安装验证。
 
 | 排名 | 仓库 | 今日新增 Stars | 总 Stars | 功能简介 | 是否值得配置 | Windows / 成本与前置条件 | 与现有工具的关系 |
 | ---: | :--- | ---: | ---: | :--- | :--- | :--- | :--- |
-| 1 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 3193 | 107644 | 用HTML/JS制作并渲染MP4的AI视频编辑器与框架 | 可观望：与办公文档、工程审查、知识库和自动化主线关联较弱；仅在产品演示或汇报短片场景有边际价值，且需维护Node环境，建议先核对现有视频制作链路。 | Windows有桌面版；CLI需Node.js≥22.19、npm，可能需Git LFS。Studio有免费额度，Pro约25美元/月；代理调用模型及渲染硬件要求未确认。 | 可作为Codex/Claude Code的视频生成插件，与现有文档、审查工具重叠低；是否已有视频链路需核对。 |
-| 2 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 1685 | 17000 | 面向授权渗透测试的自主红队代理，集成终端、浏览器与逆向工具 | 不建议配置：偏授权渗透与红队，不是通用工程审查工具；会拉起多容器和外部模型，权限与误用风险高；除非已有明确的授权安全测试流程，否则不建议配置。 | 需Docker Compose v2，Windows可用PowerShell原生或WSL2；默认启动PostgreSQL、Neo4j、沙箱等服务，另配LLM API密钥；硬件与API费用未确认。 | 可通过MCP接入Codex/Claude Code，属安全测试补充；与办公文档、知识库、常规工程审查重叠低，需核对已有安全工具。 |
-| 3 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 1303 | 43361 | 自托管多智能体渗透测试平台，用真实工具执行并保留流量证据。 | 不建议配置：面向授权渗透测试而非办公文档或工程审查；自动执行攻击工具、需维护PostgreSQL和隔离环境，误用与合规风险高。 | Docker Desktop（Windows需专用覆盖配置）或WSL，PostgreSQL 16+，外部LLM API或本地Ollama；模型调用可能收费，硬件未确认。 | 与Codex、Claude Code的代码审查不重叠；仅与已有安全扫描或渗透工具可能重叠，需核对。 |
-| 4 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | 968 | 41510 | 本地插件把工具输出移出上下文，用SQLite沙箱检索压缩结果。 | 值得配置：直接适配用户已用的Codex、Claude Code和Pi；减少长日志、网页输出的上下文占用，数据本地存储，适合自动化与知识检索。 | 需Node 24.15+和npm；Windows还需Git for Windows（Git Bash）；本地SQLite，无Docker；插件免费，Gateway为可选付费服务，硬件未确认。 | 与Claude Code、Codex、Pi现有上下文、记忆或MCP配置功能重叠，安装前需核对已有插件。 |
-| 5 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 769 | 214272 | 面向AI编码代理的提示词与技能包，主打精简代码、代码审查与仓库审计。 | 可观望：可装入Codex或Claude Code，但效果数据均为作者自测，且会全局改变编码风格并在会话中注入hook，建议先在非关键仓库试用。 | Windows下hook兼容性未确认；未确认是否需Node/npm；不额外收费，使用现有代理额度；MIT许可。 | 与现有Codex/Claude Code的编码、代码审查流程重叠；需核对既有skills与提示词。 |
-| 6 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 726 | 128671 | 本地语音克隆、配音、口述与转写多用工作站。 | 可观望：语音转写可辅助会议记录和知识库入库，但依赖本地模型与GPU，且AGPL-3.0对分发改造有限制，先确认是否真有语音需求。 | 有Windows x64安装包，支持CUDA/ROCm/CPU；需自行下载模型；显存要求未确认；AGPL-3.0，另有付费Pro/Cloud。 | 可用于转写与配音以补充办公文档、知识库流程；需核对已有语音或转写工具。 |
-| 7 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 672 | 273305 | 支持多模型与消息网关的自我改进型 AI Agent，含记忆、定时任务和子代理。 | 可观望：可补充跨会话记忆、定时自动化与消息入口，但会与现有多种 Agent 重叠，且自我改写技能和长期记忆需先评估权限与审计。 | Windows 原生安装，亦可用 WSL；需 Python/Node 等依赖。模型可用自备 API Key 或 Nous Portal 订阅，费用未确认；硬件未确认。 | 与 Codex、Claude Code、Pi Agent 在编码/对话代理上重叠；记忆、调度和消息网关为补充，需核对已有配置。 |
-| 8 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | 651 | 80546 | 本地代理把多种编码 Agent 接入多家模型提供商，支持切换与回退。 | 可观望：直接覆盖 Codex、Claude Code、Pi 等，可做模型路由和故障回退；但免费额度依赖各提供商且会变动，代理会接触密钥和代码，宜先小范围验证。 | 提供 Windows PowerShell 安装；需至少一个模型提供商账号或 API Key，免费额度受第三方限制；本地语音为可选。许可证 AGPL v3。 | 与现有 Codex、Claude Code、DeepSeek、Pi Agent 的模型接入高度重叠；主要补充统一路由、回退和配额管理，需核对已有配置。 |
-| 9 | [obra/superpowers](https://github.com/obra/superpowers) | 588 | 338856 | 为编码代理提供技能包与开发方法论的插件框架 | 值得配置：README明确支持 Claude Code、Codex、Pi 离线安装，正好覆盖用户三款编码代理；能提供需求梳理、计划与自查流程，适合工程审查场景，但需核对现有技能配置避免冲突。 | 按各 harness 的插件市场或 git 包安装；未确认 Windows 原生是否完整可用，需核对 Shell 环境；模型调用费用由所用代理承担；无需额外硬件。 | 与 Codex、Claude Code、Pi 已有技能或提示词规则重叠，需核对已有配置。 |
-| 10 | [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | 563 | 5338 | 自托管客服工单台，含邮件、在线聊天与知识库 | 可观望：面向团队客服的工单系统，含求助中心与自动化规则，对个人办公文档与工程审查的日常用途有限；仅当确实要做对外客服或自建对外知识库时才有价值。 | 可用 Docker 或二进制部署，需要 Postgres，官方 Docker Compose 含 Redis；WhatsApp 依赖 Meta Cloud API；AI 功能需自备模型密钥，费用与单二进制 Windows 支持未确认。 | 求助中心与知识库功能可能与现有知识库工具重叠，工单与自动化多为新增，需核对已有配置。 |
+| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 2614 | 18042 | 面向红队的自主渗透测试与攻击链 Agent，提供 CLI/工作区。 | 不建议配置：专攻红队渗透与攻击链编排，和办公文档、工程审查、知识库及通用自动化关联弱；还需常驻 Docker 多服务并配置模型 API，维护成本高。 | Docker 与 Compose v2；Windows 原生 PowerShell 或 WSL2；需配置模型提供方/API Key，可能产生调用费；Neo4j、PostgreSQL 等本地服务；硬件要求未确认。 | 与 Codex/Claude Code 有调用集成，但属专用安全 Agent；是否与现有自动化或审查流程重叠需核对已有配置。 |
+| 2 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 2118 | 108689 | 将 HTML/CSS/JS 渲染为 MP4 的开源 AI 视频编辑器与 Agent 技能。 | 可观望：视频制作与用户办公文档、工程审查、知识库主线关联弱；若需产品演示、教程或动态图表，可作为 Codex/Claude Code 的专项技能评估。 | 需 Node.js ≥22.19、Git LFS；Windows 可用桌面应用/CLI；Studio 有免费额度及付费计划，模型/API 费用与硬件要求未确认。 | 可与 Claude Code/Codex 以技能方式补充视频生成；与现有文档、知识库和自动化工具无直接重叠，需核对已有配置。 |
+| 3 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 1276 | 44123 | 自托管多代理渗透测试平台，用 Planner/Worker 执行扫描并留存证据。 | 不建议配置：用户重点是办公文档、工程审查、知识库和自动化，渗透测试并非核心场景；Docker/Linux 沙箱与进攻性工具链增加运维和合规成本，热门不等于适用。 | Docker Compose、PostgreSQL、Linux 沙箱与 Landlock；Windows 需 Docker Desktop/WSL 叠加配置；LLM 可接 Anthropic/OpenAI 兼容或 Ollama，API 费用未确认。 | 与通用编码代理自动化有局部重叠；渗透测试对办公、审查、知识库补充有限，需核对已有配置。 |
+| 4 | [obra/superpowers](https://github.com/obra/superpowers) | 850 | 339230 | 面向编码代理的技能框架，内置需求澄清、计划、TDD 和子代理开发流程。 | 值得配置：原生支持用户所用的 Claude Code、Codex、Pi，可用于统一工程审查与开发流程；但技能会自动触发，建议先小范围试用并约束流程，避免拖慢简单任务。 | 无独立服务、硬件或模型权重；按 Claude Code、Codex、Pi 分别以插件或包安装，模型调用沿用现有代理及 API，费用未确认；Windows 兼容性未确认。 | 直接补充 Claude Code、Codex、Pi 的工程审查与自动化；需核对是否已有同类技能或流程配置，避免重复触发。 |
+| 5 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | 794 | 41789 | 本地插件，将工具输出存入沙箱与 SQLite 索引，减少编码代理上下文占用。 | 值得配置：同时支持 Claude Code、Codex、Pi，贴合文档与工程审查中的长输出场景；可先小范围验证节省效果与钩子稳定性。 | Node 24.15.0+，Windows 需 Git for Windows/Git Bash；本地 SQLite，未提 GPU；插件免费，托管 Gateway 另收费；ELv2 源可用许可。 | 与代理自带上下文压缩、MCP 工具及本地知识库功能可能重叠，需核对已有配置。 |
+| 6 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 753 | 71399 | 汇总 Claude Code 子代理、命令、技能、Hooks、MCP 与内存等实践的资料库。 | 可观望：含大量配置示例，可辅助整理办公与审查工作流；但属资料集合而非可配置工具，需按官方文档核验后选用。 | 主要为 HTML 文档，未见运行环境或硬件要求；查阅无需 API；示例有效性及与当前版本兼容性未确认。 | 与 Claude Code 官方文档、现有规则/技能及知识库资料重叠，需核对已有内容。 |
+| 7 | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 569 | 176494 | 一批面向 Claude Code、Codex 等的角色化 Agent 提示词与安装脚本。 | 可观望：可以挑选代码审查、技术写作等少量角色试用；如果全量安装，会引入大量无关角色，效果目前只有宣传自述，需要自行验证。 | README 称有 Windows 应用；命令行安装脚本为 Shell，需要 Bash/WSL，原生 PowerShell 支持尚未确认。它不包含模型或 API，需要自备账号，硬件要求未说明。 | 它与 Claude Code、Codex 的内置代理以及现有自定义提示词重叠；需要先核对已有配置，再选择性使用。 |
+| 8 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | 523 | 1915 | 基于 Avalonia 的 C#/.NET IDE，内置调试、性能分析、热重载和 MCP 服务。 | 可观望：它主要面向 .NET 开发，与办公文档、知识库场景关联较弱；只有当工程审查涉及 C#/.NET 时，它的调试与 MCP 能力才有价值。 | 提供 Windows x64/Arm64 安装包与 WinGet；需要 .NET SDK 8+ 和 Git，容器与 Blazor 调试另需 Docker、Chromium。MIT 免费，硬件要求与 Agent API 费用尚未确认。 | 它的 MCP 功能可补充 Claude Code、Codex 的 .NET 调试能力；但与现有 IDE 功能重叠，需要先核对已有工具配置。 |
+| 9 | [yetone/magpie](https://github.com/yetone/magpie) | 404 | 49534 | 聚合多家模型订阅与API密钥，在多个代理间统一路由并配额耗尽时切换。 | 值得配置：用户同时使用 Codex、Claude Code、Pi 和 DeepSeek，多账户/多套餐时可统一选模与故障转移；但其会读取登录凭据并改写代理配置，启用前应核对授权与备份。 | Windows 原生可用，另有 Docker；需已有套餐、API Key 或本地模型；可能读取系统凭据并改写代理配置；额外收费未确认。 | 与 Codex、Claude Code、Pi、DeepSeek 各自的模型与密钥配置重叠，并补充跨代理路由、配额切换；需核对现有网关。 |
+| 10 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 364 | 125320 | 为编码代理提供规格、计划、测试、审查、发布等 Markdown 技能与命令。 | 可观望：偏软件编码流程，对办公文档和知识库帮助有限；若主要用于代码审查，可先试点单技能，避免整套指令与现有规范冲突。 | 技能为 Markdown；Windows 可用，需 Git/Node、对应插件或手工复制；Codex 原生插件要求 v0.122+，未确认本机版本；模型调用仍计费。 | 与现有 CLAUDE.md/AGENTS.md、Codex/Claude Code 的审查测试流程及 Pi 自定义指令可能重叠；需核对已有技能。 |
 
 在 Codex 里问：今天有哪些值得配置的 AI 仓库？或：评估第 3 个仓库是否适合我的电脑。由你决定哪些要配置。
 
 ## 证据与采集范围
-- [heygen-com/hyperframes README](https://github.com/heygen-com/hyperframes#readme)；最近推送 2026-12-16T09:46:51Z；许可证 Apache-2.0
-- [BitterSecurity/Decepticon README](https://github.com/BitterSecurity/Decepticon#readme)；最近推送 2026-12-16T09:45:53Z；许可证 Apache-2.0
-- [BaaRai/ARTEX README](https://github.com/BaaRai/ARTEX#readme)；最近推送 2026-12-16T03:24:04Z；许可证 AGPL-3.0
-- [mksglu/context-mode README](https://github.com/mksglu/context-mode#readme)；最近推送 2026-12-16T07:06:36Z；许可证 NOASSERTION
-- [DietrichGebert/ponytail README](https://github.com/DietrichGebert/ponytail#readme)；最近推送 2026-12-14T17:44:57Z；许可证 MIT
-- [debpalash/VoiceStudio README](https://github.com/debpalash/VoiceStudio#readme)；最近推送 2026-12-14T17:46:50Z；许可证 AGPL-3.0
-- [NousResearch/hermes-agent README](https://github.com/NousResearch/hermes-agent#readme)；最近推送 2026-12-16T09:48:16Z；许可证 NOASSERTION
-- [Alishahryar1/free-claude-code README](https://github.com/Alishahryar1/free-claude-code#readme)；最近推送 2026-12-16T00:22:21Z；许可证 NOASSERTION
-- [obra/superpowers README](https://github.com/obra/superpowers#readme)；最近推送 2026-12-15T23:21:03Z；许可证 MIT
-- [abhinavxd/libredesk README](https://github.com/abhinavxd/libredesk#readme)；最近推送 2026-12-15T20:27:23Z；许可证 AGPL-3.0
+- [BitterSecurity/Decepticon README](https://github.com/BitterSecurity/Decepticon#readme)；最近推送 2026-12-17T02:13:35Z；许可证 Apache-2.0
+- [heygen-com/hyperframes README](https://github.com/heygen-com/hyperframes#readme)；最近推送 2026-12-17T02:19:24Z；许可证 Apache-2.0
+- [BaaRai/ARTEX README](https://github.com/BaaRai/ARTEX#readme)；最近推送 2026-12-17T01:24:07Z；许可证 AGPL-3.0
+- [obra/superpowers README](https://github.com/obra/superpowers#readme)；最近推送 2026-12-16T18:56:55Z；许可证 MIT
+- [mksglu/context-mode README](https://github.com/mksglu/context-mode#readme)；最近推送 2026-12-16T13:05:44Z；许可证 NOASSERTION
+- [shanraisshan/claude-code-best-practice README](https://github.com/shanraisshan/claude-code-best-practice#readme)；最近推送 2026-12-16T06:33:30Z；许可证 MIT
+- [msitarzewski/agency-agents README](https://github.com/msitarzewski/agency-agents#readme)；最近推送 2026-12-03T17:06:38Z；许可证 MIT
+- [Zaneris/passenger README](https://github.com/Zaneris/passenger#readme)；最近推送 2026-12-16T16:30:52Z；许可证 MIT
+- [yetone/magpie README](https://github.com/yetone/magpie#readme)；最近推送 2026-12-17T02:11:54Z；许可证 MIT
+- [addyosmani/agent-skills README](https://github.com/addyosmani/agent-skills#readme)；最近推送 2026-12-03T05:46:19Z；许可证 MIT
 - [Trending 来源](https://github.com/trending/?since=daily)
 - [Trending 来源](https://github.com/trending/python?since=daily)
 - [Trending 来源](https://github.com/trending/typescript?since=daily)
