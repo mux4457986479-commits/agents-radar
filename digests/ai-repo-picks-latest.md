@@ -1,34 +1,34 @@
-# 值得配置吗？AI 仓库每日 Top 10 · 2026-12-18
+# 值得配置吗？AI 仓库每日 Top 10 · 2026-12-19
 
-采集时间：2026-12-18T01:29:34.964Z。每日综合榜及 9 个语言榜采样，AI 相关性依据仓库介绍及 topics；去重后按今日新增 Stars 降序取前十。
+采集时间：2026-12-19T01:15:53.318Z。每日综合榜及 9 个语言榜采样，AI 相关性依据仓库介绍及 topics；去重后按今日新增 Stars 降序取前十。
 排序依据为 GitHub Trending 报告的今日新增 Stars；不是总 Stars，也不是全 GitHub 的穷尽排名。建议是基于 README 的初评，未经本机安装验证。
 
 | 排名 | 仓库 | 今日新增 Stars | 总 Stars | 功能简介 | 是否值得配置 | Windows / 成本与前置条件 | 与现有工具的关系 |
 | ---: | :--- | ---: | ---: | :--- | :--- | :--- | :--- |
-| 1 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 1463 | 109645 | 用HTML、CSS和媒体素材确定性渲染MP4的AI视频编辑框架 | 可观望：可作为Codex或Claude Code的视频制作技能，但与你当前的办公文档、工程审查、知识库和自动化主线关联较弱，先评估真实视频需求。 | Windows有桌面应用；CLI需Node.js≥22.19并可能需Git LFS，渲染依赖未确认；本地框架Apache-2.0，Studio免费档及付费模型/额度可能产生云服务费用。 | 与Codex、Claude Code为技能扩展而非替代；需核对已有视频生成或剪辑工具，和文档、审查、知识库重叠低。 |
-| 2 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 1419 | 19202 | 面向授权红队的自主渗透测试Agent，提供CLI与多服务栈 | 不建议配置：核心是进攻性安全测试，非办公文档、工程审查或知识库自动化；会引入Docker多服务、LLM密钥与攻击工具隔离成本，除非有明确授权测试场景。 | Windows可用PowerShell原生或WSL2，需Docker Compose v2；默认启动LiteLLM、PostgreSQL、Neo4j等，并需配置模型提供商与API密钥，费用和硬件未确认。 | 与现有文档和知识库工具链重叠低；若已有授权安全测试流程，需核对是否重复配置，且不应替代代码/工程审查流程。 |
-| 3 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 1265 | 72540 | Claude Code 代理、命令、技能与 MCP 配置实践资料库。 | 可观望：适合作为 Claude Code 配置参考，但属文档合集而非即插即用工具，内容需逐项核验后再采用。 | 无特定运行环境；示例依赖 Claude Code；Windows 原生/WSL/Docker 与 API 费用未确认。 | 与 Claude Code 现有命令、技能、MCP 配置重叠，需核对已有配置后择取。 |
-| 4 | [morluto/rea](https://github.com/morluto/rea) | 1215 | 502943 | 为编码代理提供 MCP 逆向分析工具，可检查二进制、网页和 App。 | 可观望：与工程审查和安全研究有交集，但偏逆向分析，配置链较长，非办公文档或知识库主线。 | 需 Node.js 与 npx 注册 MCP；原生分析依赖 Hopper/Ghidra/IDA 等；Windows 原生/WSL/Docker 与 API 费用未确认。 | 补充 Claude Code/Codex 的 MCP 能力；与代码审查、逆向安全工具可能重叠，需核对已有配置。 |
-| 5 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 812 | 3037 | 为编码代理提供生成启动片、演示动画及可改源码的动效技能。 | 不建议配置：主要产出营销与演示视频，偏离办公文档、工程审查、知识库与自动化重心；并引入 Python/FFmpeg 渲染链，除非近期做视频，否则收益低。 | 本地渲染需 Python 3.10+、带 libx264/ffprobe 的 FFmpeg 及多个 Python 库；安装涉及 npx 或代理插件；Windows 原生兼容性未确认，额外模型/API 收费未确认。 | 需核对既有代理技能与插件；与办公文档、工程审查、知识库和自动化流程的直接重叠有限。 |
-| 6 | [obra/superpowers](https://github.com/obra/superpowers) | 571 | 339804 | 面向编码代理的开发方法论技能框架，涵盖需求澄清、计划、TDD与子代理开发。 | 值得配置：直接支持 Codex、Claude Code 与 Pi，可把需求澄清、计划、测试和子代理审查固化为工程流程；流程偏重，建议先在单个项目试点。 | 通过各代理的插件/技能方式分别安装；无独立模型权重；Pi 的子代理与任务清单可能需配套包；代理模型费用另计，Windows 原生兼容性未确认。 | 与现有 Codex/Claude Code/Pi 的规划、代码审查和自动化能力可能重叠；需核对已装插件，避免重复触发。 |
-| 7 | [yetone/magpie](https://github.com/yetone/magpie) | 400 | 49902 | 将已付费订阅与API密钥汇成统一本地网关，供多种AI代理切换模型和故障转移。 | 值得配置：你同时使用Codex、Claude Code、DeepSeek与Pi Agent，它能统一管理密钥、模型路由和额度切换；需先核对现有网关配置及隐私设置。 | 提供Windows原生、Linux和Docker版本；无需额外模型，费用取决于已接订阅或API；硬件要求未确认。 | 需核对已有路由配置；与Codex、Claude Code、Pi Agent直接集成，属于补充层。 |
-| 8 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | 386 | 2158 | 面向C#/.NET的开源IDE，内置调试、性能分析、数据库工具与MCP代理接口。 | 不建议配置：你的重点是办公文档、工程审查、知识库和自动化；只有开展C#/.NET开发或审查时才明显相关，当前无需增设重型IDE。 | Windows x64/Arm64原生安装；需.NET SDK 8+和Git，部分功能需Node/Bun或容器引擎；免费开源、无账户，硬件要求未确认。 | 与Codex、Claude Code可通过MCP互补；需核对现有IDE和代理配置，不替代文档或知识库工具。 |
-| 9 | [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | 374 | 11150 | 教学型 arXiv 论文 RAG 项目，含抓取、混合检索、Agent 与监控。 | 可观望：适合参考 RAG 管线与自动化架构，但面向学术论文、多服务重且非办公文档成品；需核对现有知识库方案后决定。 | Docker Desktop、Python 3.12+、UV；8GB+内存、20GB+磁盘；需 Jina、Langfuse 密钥及 Telegram 令牌，费用未确认；Windows 兼容细节未确认。 | 与知识库/RAG 建设方向重叠；需核对已有配置，学术论文场景非通用办公文档方案。 |
-| 10 | [yikart/AiToEarn](https://github.com/yikart/AiToEarn) | 321 | 29928 | 社媒内容创作、分发变现与自动互动平台，支持 MCP 接入 AI 助手。 | 不建议配置：主打自媒体内容变现与多平台自动发布，与办公文档、工程审查、知识库主线关联弱；接入需平台授权和外部账号。 | 网页/MCP 需注册、API Key 与 OAuth；自部署需 Docker 和密钥；Node 20.18.x 线索；模型费用、Windows 兼容性未确认。 | 可补充跨平台内容自动化，但需核对已有自动化配置；与文档、评审、知识库重叠低。 |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca) | 2729 | 194505 | 多代理编排桌面 IDE，支持并行工作树、差异审查、CLI 自动化与远程接续。 | 可观望：适配 Windows 及现有 Claude Code/Codex，可承接工程审查与自动化；但整套 IDE 集成成本高，且与已有代理客户端重叠，建议先试用核心流程。 | Windows 原生安装；需自备 Claude Code/Codex 等订阅或 API，费用未确认；远程/移动可选，硬件要求未确认。 | 与 Claude Code、Codex、Pi Agent 的终端使用及审查/自动化流程重叠，需核对已有配置。 |
+| 2 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 1184 | 73593 | Claude Code 最佳实践及 Agents、Skills、Hooks 等资料汇编。 | 不建议配置：主要是资料汇编而非可安装工具；可作为 Claude Code 用法参考，但内容需按当前版本筛选，不值得优先配置。 | 无需安装运行；阅读网页即可，无硬件或 API 门槛；示例与当前 Claude Code 版本兼容性未确认。 | 与 Claude Code 官方文档及现有知识库重叠，仅作补充参考，需核对已有资料。 |
+| 3 | [morluto/rea](https://github.com/morluto/rea) | 1163 | 503997 | 通过MCP或CLI让编码代理分析二进制、应用和网站实现 | 可观望：适合逆向竞品功能或排查闭源程序，但与办公文档、知识库和常规工程审查关联较弱；Windows支持与分析引擎成本未确认，先观望。 | 需Node.js/npx及支持MCP的代理；原生分析可能需Hopper、Ghidra、IDA等。Windows原生/WSL支持、硬件和API收费未确认。 | 与Codex、Claude Code、Pi的MCP扩展可能重叠，需核对已有配置；对工程审查仅属补充。 |
+| 4 | [obra/superpowers](https://github.com/obra/superpowers) | 712 | 340448 | 面向编码代理的技能框架，以头脑风暴、计划、TDD和子代理推进开发 | 值得配置：已支持Codex、Claude Code和Pi，可把工程审查与自动化任务纳入设计—计划—验证流程；但会拉长任务并增加模型消耗，建议小范围试用。 | 在各代理中分别安装插件或Pi包；需Git与相应代理环境，Windows原生支持未确认；硬件未确认；模型API费用另计。 | 与现有代理技能、插件及AGENTS/CLAUDE指令可能重叠，需核对已有配置并避免重复注入。 |
+| 5 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 677 | 4037 | 为编码代理提供动态设计与发布影片生成技能，输出可编辑代码。 | 可观望：用户关注文档、工程审查和知识库，影片制作非核心；若需产品演示或汇报视频可作补充，但需另配渲染链。 | 需 Python 3.10+、FFmpeg（libx264/ffprobe）及可选 Python 包；用 npx 或 Codex/Claude 插件安装。Windows 原生支持未明确，或需 WSL；API 收费未确认。 | 可接入 Codex/Claude Code，补充可视化演示；与办公文档、工程审查、知识库无直接重叠，需核对现有技能/插件。 |
+| 6 | [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | 654 | 15302 | 将 150+ 渗透测试工具接入 MCP，供 AI 代理自动执行安全测试。 | 不建议配置：面向渗透测试与漏洞利用，与文档、工程审查、知识库无直接关联；需大量高权限工具，风险和维护成本高，仅授权安全测试可考虑。 | 主要按 Linux/apt 安装大量安全工具，需 Python 与浏览器/驱动；Windows 原生支持未确认，或需 WSL/Docker（Docker 仅泛提）。API 收费未确认。 | 可作为 MCP 接入现有代理，但与文档、审查、知识库无重叠；不等同于代码安全审查，需核对已有 MCP 配置。 |
+| 7 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 620 | 131027 | 为编码代理提供前端与网页设计规范、文案和浏览器检查的 Agent 技能。 | 可观望：偏向网站与仪表盘视觉设计，和办公文档、工程审查、知识库核心场景关联有限；若需产出网页界面可再评估。支持 Codex、Claude Code 与 Pi。 | Node 22+、Chrome/Edge/Chromium；可用 npx 或代理插件安装。精简包称无需账号或 API Key，但浏览器检查会执行本地页面脚本；Windows 完整兼容性未确认。 | 与 Codex、Claude Code、Pi 的技能机制衔接；需核对已有技能配置，主要补充前端设计，而非文档审查或知识库。 |
+| 8 | [yikart/AiToEarn](https://github.com/yikart/AiToEarn) | 481 | 30314 | 面向自媒体的 AI 内容创作、多平台发布、互动与变现平台。 | 不建议配置：核心是社交媒体内容分发和变现，与办公文档、工程审查、知识库主线偏离；且需授权多平台账号并使用云端 MCP，接入面和数据边界较大。 | 可网页或 MCP 使用，需 API Key/OAuth；自部署需 Docker，项目标注 Node 20.18。AI 模型与平台授权费用、硬件要求未确认。 | 支持 MCP 接入 Codex、DeepSeek 等，需核对已有自动化配置；与现有文档、工程审查和知识库工具补充性弱。 |
+| 9 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 418 | 128166 | 为编码代理提供界面设计、评审与反模板化检测技能。 | 可观望：支持 Codex、Claude Code、Pi，但核心是网页界面设计、可用性与可访问性审查；对办公文档、知识库和自动化主线帮助有限。 | 需 Node/npx；检测器无需 LLM 或 API Key；其他命令依赖现有代理模型；Windows 原生支持未明确确认。 | 作为 Claude Code/Codex/Pi 的设计类技能补充；与现有代理技能和前端审查流程需核对是否重复。 |
+| 10 | [yetone/magpie](https://github.com/yetone/magpie) | 332 | 50231 | 本地网关聚合多个 AI 订阅与 API Key，为各代理切换模型并故障转移。 | 值得配置：用户同时使用 Codex、Claude Code、DeepSeek 与 Pi，可统一模型路由和额度切换；但会读取代理登录信息并改写配置，需先审查权限与各平台条款。 | 支持 Windows、Docker、CLI/TUI/Web；需已有订阅或 API Key，费用随各服务商；硬件未说明。 | 与现有各代理的模型/密钥配置及可能的网关重叠；适合多供应商切换，需核对已有路由方案。 |
 
 在 Codex 里问：今天有哪些值得配置的 AI 仓库？或：评估第 3 个仓库是否适合我的电脑。由你决定哪些要配置。
 
 ## 证据与采集范围
-- [heygen-com/hyperframes README](https://github.com/heygen-com/hyperframes#readme)；最近推送 2026-12-18T01:19:27Z；许可证 Apache-2.0
-- [BitterSecurity/Decepticon README](https://github.com/BitterSecurity/Decepticon#readme)；最近推送 2026-12-17T20:45:53Z；许可证 Apache-2.0
-- [shanraisshan/claude-code-best-practice README](https://github.com/shanraisshan/claude-code-best-practice#readme)；最近推送 2026-12-17T03:37:48Z；许可证 MIT
-- [morluto/rea README](https://github.com/morluto/rea#readme)；最近推送 2026-12-18T00:34:19Z；许可证 MIT
+- [stablyai/orca README](https://github.com/stablyai/orca#readme)；最近推送 2026-12-19T01:14:51Z；许可证 MIT
+- [shanraisshan/claude-code-best-practice README](https://github.com/shanraisshan/claude-code-best-practice#readme)；最近推送 2026-12-18T06:33:30Z；许可证 MIT
+- [morluto/rea README](https://github.com/morluto/rea#readme)；最近推送 2026-12-19T01:14:49Z；许可证 MIT
+- [obra/superpowers README](https://github.com/obra/superpowers#readme)；最近推送 2026-12-18T17:52:18Z；许可证 MIT
 - [Leonxlnx/cinetic README](https://github.com/Leonxlnx/cinetic#readme)；最近推送 2026-12-16T16:54:37Z；许可证 MIT
-- [obra/superpowers README](https://github.com/obra/superpowers#readme)；最近推送 2026-12-18T01:26:20Z；许可证 MIT
-- [yetone/magpie README](https://github.com/yetone/magpie#readme)；最近推送 2026-12-17T20:45:13Z；许可证 MIT
-- [Zaneris/passenger README](https://github.com/Zaneris/passenger#readme)；最近推送 2026-12-17T23:11:06Z；许可证 MIT
-- [jamwithai/production-agentic-rag-course README](https://github.com/jamwithai/production-agentic-rag-course#readme)；最近推送 2026-06-05T07:23:49Z；许可证 MIT
-- [yikart/AiToEarn README](https://github.com/yikart/AiToEarn#readme)；最近推送 2026-12-14T09:12:44Z；许可证 MIT
+- [0x4m4/hexstrike-ai README](https://github.com/0x4m4/hexstrike-ai#readme)；最近推送 2026-08-03T14:33:09Z；许可证 MIT
+- [Leonxlnx/taste-skill README](https://github.com/Leonxlnx/taste-skill#readme)；最近推送 2026-12-19T01:08:33Z；许可证 MIT
+- [yikart/AiToEarn README](https://github.com/yikart/AiToEarn#readme)；最近推送 2026-12-18T06:05:24Z；许可证 MIT
+- [pbakaus/impeccable README](https://github.com/pbakaus/impeccable#readme)；最近推送 2026-12-19T01:04:52Z；许可证 Apache-2.0
+- [yetone/magpie README](https://github.com/yetone/magpie#readme)；最近推送 2026-12-19T01:14:57Z；许可证 MIT
 - [Trending 来源](https://github.com/trending/?since=daily)
 - [Trending 来源](https://github.com/trending/python?since=daily)
 - [Trending 来源](https://github.com/trending/typescript?since=daily)
