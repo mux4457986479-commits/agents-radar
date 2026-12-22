@@ -1,34 +1,34 @@
-# 值得配置吗？AI 仓库每日 Top 10 · 2026-12-21
+# 值得配置吗？AI 仓库每日 Top 10 · 2026-12-22
 
-采集时间：2026-12-21T01:14:49.783Z。每日综合榜及 9 个语言榜采样，AI 相关性依据仓库介绍及 topics；去重后按今日新增 Stars 降序取前十。
+采集时间：2026-12-22T03:20:00.380Z。每日综合榜及 9 个语言榜采样，AI 相关性依据仓库介绍及 topics；去重后按今日新增 Stars 降序取前十。
 排序依据为 GitHub Trending 报告的今日新增 Stars；不是总 Stars，也不是全 GitHub 的穷尽排名。建议是基于 README 的初评，未经本机安装验证。
 
 | 排名 | 仓库 | 今日新增 Stars | 总 Stars | 功能简介 | 是否值得配置 | Windows / 成本与前置条件 | 与现有工具的关系 |
 | ---: | :--- | ---: | ---: | :--- | :--- | :--- | :--- |
-| 1 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 1369 | 6900 | 面向编码代理的动效与发布短片生成技能，产出可编辑视频代码。 | 不建议配置：主打发布短片与动效设计，和办公文档、工程审查、知识库、自动化主线关联弱；除非确有产品视频需求，否则配置收益有限。 | 支持 Codex、Claude Code 等代理；本地渲染需 Python 3.10+、FFmpeg，Windows 可原生运行但未确认完整兼容；代理调用可能产生 API 费用。 | 与现有编码代理可集成，但属视频创作补充；需核对已有视频或 Remotion 配置，避免重复。 |
-| 2 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 659 | 131530 | 本地语音克隆、配音、转写与有声书制作工具，覆盖多语言。 | 可观望：转写与配音可辅助会议纪要、文档讲解，但非审查或知识库核心；本地模型对硬件有要求，且 AGPL 与语音克隆合规需先评估。 | Windows 10/11 x64 有 EXE，CPU 或 NVIDIA CUDA，AMD ROCm 可选；需下载本地模型，显存与内存门槛未确认；本地使用无 API 费证据，另有云和 Pro 服务。 | 转写与听写可与办公及知识库流程互补；是否已有同类工具或代理语音能力需核对。 |
-| 3 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 659 | 41048 | 个人交易代理：多代理研究、回测、组合与券商连接。 | 不建议配置：聚焦量化交易、回测与模拟/实盘券商连接，和办公文档、工程审查、知识库及常规自动化关联弱；还需模型与行情接口，金融风险高。 | pip/CLI 与 Docker 部署；需 Python 3.11–3.14 和模型 API 密钥；Windows 原生兼容未明确；行情/券商接口可能收费，硬件未确认。 | 可与 Codex/Claude Code 通过 MCP 集成，但业务领域基本不重叠；需核对已有配置。 |
-| 4 | [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | 636 | 16152 | 面向渗透测试的 MCP 安全自动化平台，集成 150+ 工具与代理。 | 不建议配置：偏攻击性渗透测试而非代码或工程审查；需大量 Kali 式安全工具，权限与合规风险高，Windows 原生支持证据不足，和现有办公自动化主线关联弱。 | Python 3.8+，需自行安装 nmap、sqlmap 等大量安全工具；README 多用 apt/sudo，Linux/WSL 较现实；Docker 支持有提及但细节未确认；硬件未确认。 | 可作为 Claude Code/Codex 的 MCP 补充，但属渗透测试；与工程审查、知识库工具需核对是否已有安全扫描配置。 |
-| 5 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 630 | 325794 | 面向 Claude Code、Codex 等的代理工作流套件，含技能、记忆、审查与安全钩子。 | 可观望：直接覆盖 Codex/Claude Code 与工程审查，但会接管钩子和上下文，改动面大；宜先在隔离项目试用，核对与现有配置冲突。 | Windows 原生可按 README 用 PowerShell 与 npx.cmd；需 Node 18+、Git；Claude 插件需 Claude Code 2.1+。WSL/Docker、硬件、模型 API 费用未确认；Pro 私有仓库 19 美元/席/月起。 | 与 Claude Code/Codex 原生插件、技能和记忆功能重叠，也与其他技能库重叠；需核对已有钩子与配置。 |
-| 6 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 613 | 52788 | 收录 3882+ 个代理技能及本地目录工具，可按任务挑选安装到 Codex、Claude Code。 | 可观望：对办公文档、工程审查、自动化有对应技能包，但海量技能质量与安全性未认证；应只读目录、按需挑少量并审查后再装。 | 技能为 SKILL.md 文件，安装可用 GitHub CLI（gh skill）；AAS Core 本地运行需 Node（版本未确认）；Windows 有排障文档。WSL/Docker、硬件、模型调用费用未确认。 | 与 ECC 的技能、记忆及 Claude Code/Codex 自定义技能重叠；需核对现有技能目录与安装方式。 |
-| 7 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 533 | 11793 | 本地优先AI会议记事本，录设备音频、转写并保存会议笔记。 | 可观望：Windows版尚为Beta，实时转写限Apple Silicon；批量Whisper和本地模型可试，但不宜作为稳定办公依赖，先核对会议记录需求与现有配置。 | Windows x64 Beta；本地Whisper需x86-64 CPU支持AVX2/FMA/F16C/BMI2；实时转写仅Apple Silicon Mac；可BYOK或本地模型，云/Pro另计。内存/显存未确认。 | 可补充会议记录与知识库；与现有笔记/转写/知识库工具是否重叠需核对已有配置。 |
-| 8 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | 511 | 2969 | 本地AI安全扫描器，做源码审查和Docker沙箱Web渗透测试。 | 可观望：源码审查可复用Codex/Claude Code订阅或DeepSeek API，但Windows发行版未就绪且WSL兼容未证实；渗透测试还需Docker与兼容模型，暂先观望。 | 当前仅macOS/Linux发布，Windows版延后，WSL兼容未确认；源码扫描需支持工具调用的AI提供方；渗透测试需Docker及OpenAI/Morph/兼容端点；API计费。 | 与Codex/Claude Code的工程审查可互补或重叠；需核对现有安全扫描与Docker配置。 |
-| 9 | [obra/superpowers](https://github.com/obra/superpowers) | 467 | 341335 | 面向编码代理的技能库与开发流程，覆盖需求澄清、计划、TDD 和子代理协作。 | 可观望：明确支持 Codex、Claude Code 与 Pi，适合编码代理工作流；但主要面向开发实施，对办公文档和知识库帮助有限，工程审查收益需小范围验证，且每个代理需分别安装。 | 通过各代理的插件或技能机制安装，Claude Code、Codex 与 Pi 均有路径；无独立模型或硬件要求；Windows 兼容性及额外模型调用费用未确认。 | 与现有 Codex、Claude Code、Pi 的编码能力重叠，补充结构化流程；是否与已有自定义技能或插件重复需核对。 |
-| 10 | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | 337 | 67530 | 聚合多家免费 LLM 额度，提供统一 OpenAI 兼容接口、路由和故障转移。 | 可观望：可补充多模型接入与故障转移，但定位为个人实验，免费额度与条款易变；办公文档和知识库内容可能敏感，且需集中管理多家密钥，不宜作为默认生产网关。 | 提供 Windows 桌面应用和 Docker 部署，需注册多家提供商并配置密钥；免费额度受限，另有付费目录服务；调用条款、网络可用性及对 Pi 的兼容性未确认。 | 与已有 DeepSeek 及代理的模型接入重叠，补充多供应商路由与故障转移；是否已有类似网关需核对。 |
+| 1 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 1926 | 9136 | 让编码代理按脚本生成动效宣传片并保留可编辑代码的 Remotion 技能。 | 不建议配置：面向发布片、演示片和动效设计，与办公文档、工程审查、知识库及自动化主线关联弱；且需本地视频渲染链，收益有限。 | 可通过 Codex/Claude Code 插件或 npx 安装；本地渲染需 Python 3.10+、FFmpeg（libx264、ffprobe）及可选视觉依赖；Windows 兼容性与硬件/API 费用未确认。 | 与现有代理链可接，但视频动效能力是否与已有文档/演示工具重叠需核对已有配置。 |
+| 2 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 1640 | 133334 | 本地语音克隆、配音、听写转写和有声书制作工具，支持多语言。 | 可观望：听写/转写可能补充会议纪要与知识库音频处理，但主体是语音克隆和影音制作，偏离当前主线；AGPL 与模型体量需先评估。 | 提供 Windows 10/11 x64 原生安装；可用 CPU/CUDA，AMD ROCm 为可选；需下载本地语音模型，内存/显存需求未确认；Pro/Cloud 是否收费未确认。 | 转写/听写可与知识库自动化互补，但需核对已有转写或语音工具，避免重复部署。 |
+| 3 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | 1134 | 4204 | 本地 AI 安全扫描器，审查源码并在 Docker 沙箱中测试已授权 Web 应用。 | 可观望：Windows 安装包推迟，当前主要面向 macOS/Linux；可利用现有 Codex、Claude Code 或 DeepSeek。工程审查可补充安全视角，但渗透测试需授权和 Docker，暂宜观察。 | 当前提供 macOS/Linux 版，Windows 下载推迟；WSL 兼容性未确认。需 AI 提供商（可复用 Codex/Claude Code 登录或 API）；渗透测试需 Docker 和授权；硬件未确认。 | 与 Codex/Claude Code 的代码审查有部分重叠，需核对已有安全审查配置；补充源码安全扫描与渗透测试。 |
+| 4 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 793 | 12652 | 本地优先的会议记录与转录记事本，支持设备音频、SQLite 和自带模型。 | 可观望：Windows x64 为 Beta，x86 本机转录为批量模式且依赖特定指令集；若会议记录是常态可评估，暂不作为通用办公文档工具。 | Windows x64 Beta 安装包或商店；本机转录需 AVX2、FMA、F16C、BMI2；可用本地模型或自有 API；云同步为 Pro 可选，费用未确认。 | 补充会议记录和本地知识沉淀；需核对现有办公与知识库流程是否已有转录或笔记工具。 |
+| 5 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 753 | 53538 | 面向多种编码代理的可安装技能库，含目录检索与本地预览。 | 可观望：与 Codex、Claude Code 相关，含文档、工程审查和自动化技能；但 3899 项未逐项验证，README 明确不保证语义适配与安全，宜按需筛装。 | 需 Node.js 与 GitHub CLI 安装/预览；Windows 有相关文档但兼容性未完全确认；模型 API 费用取决于所用代理与技能，未确认。 | 需核对已有 Codex/Claude Code 技能与 Pi Agent 工作流；可能重叠，可补充文档、审查和自动化技能。 |
+| 6 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | 678 | 11990 | 面向大模型应用的漏洞与红队扫描器，含多种探针。 | 可观望：适合在知识库或 Agent 自动化上线前做提示注入、泄露等专项检查；但并非通用办公或工程审查工具，日常价值有限，扫描商业模型会消耗 API 配额。 | README 称支持 Windows，需 Python 3.11–3.14，可 pip/Conda；本地模型需相应硬件，商业 API 需密钥并计费；Docker/WSL 未确认。 | 与现有工程审查流程互补，可专项测试知识库/Agent 的提示注入与泄露；是否已有安全扫描需核对。 |
+| 7 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 616 | 326375 | 为 Claude Code、Codex 等代理提供技能、记忆、审查与工作流编排的插件/工具集。 | 可观望：与工程审查、自动化和跨代理记忆高度相关，且已支持 Windows 与 Codex；但会写入代理配置并启用 hooks，建议先小范围审计试用，并核对 DeepSeek/Pi 兼容性。 | 需 Node.js 18+、Git；Claude 插件需 Claude Code 2.1+；Windows 可用 PowerShell；Pro 私有仓收费；WSL/Docker、DeepSeek/Pi 及 API 费用未确认。 | 与 Codex、Claude Code 的原生技能/插件及现有代理配置可能重叠，需核对已用技能和记忆方案。 |
+| 8 | [MengTo/Skills](https://github.com/MengTo/Skills) | 505 | 12549 | 面向设计、3D/游戏与前端创意的 Codex/Claude 技能合集，含示例场景和代码。 | 不建议配置：内容集中于 Three.js、游戏特效和网页设计，与办公文档、工程审查、知识库和自动化主线匹配度低；仅偶尔做前端创意时可局部取用。 | 以 SKILL.md 和示例代码为主，可配合 Codex/Claude 使用；无需专门运行环境；部分技能引用外部模型与素材，API/费用/授权未确认。 | 与现有 Codex/Claude 技能机制重叠，但主题偏创意设计；需核对已有技能库及设计类需求。 |
+| 9 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | 471 | 1229 | 将知识打包为可校验、可挂载的本地知识镜像，供多个 AI Agent 通过 MCP 共享。 | 可观望：契合知识库与工程审查的溯源需求，且不调用模型；但当前版本与包较多、部署链路复杂，Windows 原生支持及与 Codex 等兼容性未确认，建议先小范围验证。 | 需 Node.js/npm；可配 Ollama 或 OpenAI 兼容接口，云 API 可能收费；Windows 原生、硬件要求未确认。 | 与现有知识库/RAG 需核对；可作为 Codex、Claude Code、Pi Agent 的 MCP 知识源补充，但兼容性待验证。 |
+| 10 | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | 450 | 23697 | 开放事件协议，把 AI Agent 的流式输出、工具调用和人工介入接到前端应用。 | 不建议配置：主要面向 Agent 前端应用开发，与办公文档、工程审查、知识库和自动化的直接关联弱；除非后续自建交互界面，否则接入成本偏高。 | 需 Node.js 20+ 或 Python 3.9+/.NET；模板调用 OpenAI，需 API Key 且可能收费；Windows 原生、硬件要求未确认。 | 与 MCP（工具）和 A2A（Agent 协作）互补；与现有 Codex、Claude Code、Pi Agent 的配置重叠需核对。 |
 
 在 Codex 里问：今天有哪些值得配置的 AI 仓库？或：评估第 3 个仓库是否适合我的电脑。由你决定哪些要配置。
 
 ## 证据与采集范围
 - [Leonxlnx/cinetic README](https://github.com/Leonxlnx/cinetic#readme)；最近推送 2026-12-19T21:40:49Z；许可证 MIT
-- [debpalash/VoiceStudio README](https://github.com/debpalash/VoiceStudio#readme)；最近推送 2026-12-20T16:29:12Z；许可证 AGPL-3.0
-- [HKUDS/Vibe-Trading README](https://github.com/HKUDS/Vibe-Trading#readme)；最近推送 2026-12-20T15:57:57Z；许可证 MIT
-- [0x4m4/hexstrike-ai README](https://github.com/0x4m4/hexstrike-ai#readme)；最近推送 2026-08-03T14:33:09Z；许可证 MIT
-- [affaan-m/ECC README](https://github.com/affaan-m/ECC#readme)；最近推送 2026-12-20T15:03:28Z；许可证 MIT
-- [sickn33/agentic-awesome-skills README](https://github.com/sickn33/agentic-awesome-skills#readme)；最近推送 2026-12-20T21:30:14Z；许可证 MIT
-- [fastrepl/anarlog README](https://github.com/fastrepl/anarlog#readme)；最近推送 2026-12-21T00:54:51Z；许可证 MIT
-- [openhackai/OpenHack README](https://github.com/openhackai/OpenHack#readme)；最近推送 2026-12-20T22:42:41Z；许可证 AGPL-3.0
-- [obra/superpowers README](https://github.com/obra/superpowers#readme)；最近推送 2026-12-18T17:52:18Z；许可证 MIT
-- [tashfeenahmed/freellmapi README](https://github.com/tashfeenahmed/freellmapi#readme)；最近推送 2026-12-20T09:31:57Z；许可证 MIT
+- [debpalash/VoiceStudio README](https://github.com/debpalash/VoiceStudio#readme)；最近推送 2026-12-22T02:55:59Z；许可证 AGPL-3.0
+- [openhackai/OpenHack README](https://github.com/openhackai/OpenHack#readme)；最近推送 2026-12-21T13:11:00Z；许可证 AGPL-3.0
+- [fastrepl/anarlog README](https://github.com/fastrepl/anarlog#readme)；最近推送 2026-12-22T03:18:43Z；许可证 MIT
+- [sickn33/agentic-awesome-skills README](https://github.com/sickn33/agentic-awesome-skills#readme)；最近推送 2026-12-21T21:21:43Z；许可证 MIT
+- [NVIDIA/garak README](https://github.com/NVIDIA/garak#readme)；最近推送 2026-12-22T02:57:06Z；许可证 Apache-2.0
+- [affaan-m/ECC README](https://github.com/affaan-m/ECC#readme)；最近推送 2026-12-22T00:03:02Z；许可证 MIT
+- [MengTo/Skills README](https://github.com/MengTo/Skills#readme)；最近推送 2026-12-21T09:29:42Z；许可证 MIT
+- [HiveForensics-AI/knolo-core README](https://github.com/HiveForensics-AI/knolo-core#readme)；最近推送 2026-12-22T00:33:51Z；许可证 Apache-2.0
+- [ag-ui-protocol/ag-ui README](https://github.com/ag-ui-protocol/ag-ui#readme)；最近推送 2026-12-21T23:35:32Z；许可证 MIT
 - [Trending 来源](https://github.com/trending/?since=daily)
 - [Trending 来源](https://github.com/trending/python?since=daily)
 - [Trending 来源](https://github.com/trending/typescript?since=daily)
