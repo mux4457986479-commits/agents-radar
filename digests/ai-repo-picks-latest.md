@@ -1,34 +1,34 @@
-# 值得配置吗？AI 仓库每日 Top 10 · 2026-12-23
+# 值得配置吗？AI 仓库每日 Top 10 · 2026-12-24
 
-采集时间：2026-12-23T02:16:41.057Z。每日综合榜及 9 个语言榜采样，AI 相关性依据仓库介绍及 topics；去重后按今日新增 Stars 降序取前十。
+采集时间：2026-12-24T02:35:28.294Z。每日综合榜及 9 个语言榜采样，AI 相关性依据仓库介绍及 topics；去重后按今日新增 Stars 降序取前十。
 排序依据为 GitHub Trending 报告的今日新增 Stars；不是总 Stars，也不是全 GitHub 的穷尽排名。建议是基于 README 的初评，未经本机安装验证。
 
 | 排名 | 仓库 | 今日新增 Stars | 总 Stars | 功能简介 | 是否值得配置 | Windows / 成本与前置条件 | 与现有工具的关系 |
 | ---: | :--- | ---: | ---: | :--- | :--- | :--- | :--- |
-| 1 | [stablyai/orca](https://github.com/stablyai/orca) | 2960 | 205165 | 多智能体 IDE，可并行运行、编排并审查 Codex、Claude Code 等代理。 | 值得配置：已用 Codex、Claude Code、Pi Agent；其工作树并行、差异审查和自动化编排贴合工程审查，但办公文档与知识库非重点，需先核对现有流程重复度。 | README 列出 Windows 原生 .exe，另有 macOS/Linux；需自备代理账号及订阅或 API 额度；远程与移动端可选；硬件要求未确认。 | 与现有 Codex、Claude Code、Pi Agent 属编排层叠加，需核对已有 IDE、工作树和审查流程是否重复。 |
-| 2 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 1949 | 10516 | 面向编码代理的动态设计技能，可生成并导出带音乐的产品短片。 | 不建议配置：与办公文档、工程审查、知识库和自动化主线关联较弱；除非需要制作产品解说或发布短片，否则投入产出低。 | 需 Python 3.10+、FFmpeg（libx264/ffprobe）及多个 Python 库；可作为 Codex/Claude Code 插件；Windows 兼容性与硬件要求未确认；音乐素材需核对授权。 | 作为 Codex、Claude Code 的媒体技能，与当前文档、审查、知识库流程重叠少，但需核对已有技能插件配置。 |
-| 3 | [ruvnet/RuView](https://github.com/ruvnet/RuView) | 1367 | 109742 | 用WiFi CSI做存在、生命体征和姿态感知的ESP32传感平台。 | 可观望：与办公文档、工程审查、知识库关联弱；若不做WiFi CSI硬件实验，仅Claude Code插件/MCP集成不足以支撑配置成本。 | 真实感知需ESP32等CSI硬件与标定；Docker可跑模拟数据；有Windows PyPI轮子；模型需从HuggingFace下载，部分权重有加载问题；是否需云服务未确认。 | 与办公、审查、知识库无直接重叠；自动化侧需核对是否已有Home Assistant/ESP32传感链路。 |
-| 4 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | 1089 | 5061 | 用AI做源码安全扫描，并在Docker中验证Web渗透发现。 | 可观望：源码安全扫描贴合工程审查，可复用Codex/Claude Code或DeepSeek API；但Windows原生包缺席，需先验证WSL、Docker和调用成本。 | 需自备AI服务，按API计费或复用Codex/Claude订阅；渗透测试需Docker；官方安装包当前为macOS/Linux，Windows原生版未发布，WSL兼容未确认。 | 与Codex/Claude Code互补：由它们改代码，OpenHack做安全扫描；需核对已有SAST与审查流程。 |
-| 5 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 1076 | 49874 | 自主多智能体渗透测试平台，记录发现证据，支持自托管和多种LLM。 | 不建议配置：主攻自主渗透与红队自动化，和办公文档、知识库主线弱相关；Windows部署与LLM费用、授权风险较高，需核对已有安全审查流程。 | Windows需Docker Desktop并叠加desktop compose或WSL2；需PostgreSQL、LLM API或Ollama；硬件与费用未确认；AGPL-3.0，仅限授权目标。 | 可能补充自动化安全审查，但与办公、知识库主线弱相关；需核对已有代理与安全扫描配置。 |
-| 6 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | 1025 | 12555 | LLM漏洞扫描器，用190+探针检测提示注入、数据泄漏、越狱等风险。 | 可观望：适合按需评估Codex、Claude Code、DeepSeek等模型与应用的提示注入、数据泄漏；非文档主线，扫描可能产生API费用，宜先小范围试用。 | Python 3.11至3.14，Windows、Linux、macOS可运行；本地模型需相应硬件，API目标按调用计费；无需Docker；具体模型依赖未确认。 | 补充现有LLM代理的提示注入与数据泄漏评估；可嵌入工程审查和知识库测试，需核对已有安全扫描。 |
-| 7 | [MengTo/Skills](https://github.com/MengTo/Skills) | 920 | 13197 | 面向设计与创意开发的代理技能集，涵盖 Three.js、3D 场景和游戏效果。 | 不建议配置：内容集中在网页视觉、3D 与游戏开发，与办公文档、工程审查、知识库和自动化场景关联弱；若需创意前端素材可再评估。 | README 说明可将 SKILL.md 提供给 Codex、Claude Code 或 Cursor；Windows 兼容性未确认，无需 Docker，额外 API 收费和硬件要求未确认。 | 与 Codex、Claude Code 的技能或提示词扩展机制可能重叠，需核对已有配置；对办公和工程审查补充有限。 |
-| 8 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 838 | 42479 | 个人量化交易代理，支持策略研究、回测、模拟交易和组合管理。 | 不建议配置：聚焦量化交易、券商接入和实盘流程，与办公文档、工程审查、知识库及通用自动化关联弱；若无明确交易需求，配置价值较低。 | 需 Python 3.11–3.14，可 pip 安装或用 Docker；需选择模型提供商并配置 API key，收费未确认；硬件与 Windows 原生兼容性未确认。 | 提供 API/MCP 服务，可与代理工具联动，但交易领域与现有办公和工程工具链重叠少，需核对已有配置。 |
-| 9 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 828 | 54237 | 面向 Claude Code、Codex 等的可复用技能目录，含本地检索与 MCP 接入。 | 可观望：Codex/Claude Code 可直接使用其文档、审查与自动化类技能；但 3900+ 条目质量与安全需逐项核验，不宜整库导入。 | 需 GitHub CLI 与 Node 运行本地 AAS Core；原生 Windows 可用性未确认；技能可能调用外部 API，费用未确认。 | 与 Codex、Claude Code 的技能/MCP 配置部分重叠，需核对已有技能库；可补充文档与自动化流程。 |
-| 10 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 802 | 13301 | 本地优先的会议记录与转写记事本，数据存于本地 SQLite，支持自带 API 密钥。 | 可观望：可补办公会议记录与知识沉淀，但 Windows 版为 Beta；实时转写仅部分 Mac，本地批量转写有 CPU 指令要求，宜先试用。 | Windows x64 为 Beta；Whisper 批量转写需 AVX2/FMA/F16C/BMI2；实时转写仅部分 Apple Silicon；外部 API 费用未确认。 | 可衔接办公文档与知识库沉淀；会议转写/摘要是否与现有记录或知识库工具重复需核对。 |
+| 1 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 1249 | 168632 | 为 Claude Code、Codex 等提供 UI/UX 设计规则与设计系统生成技能。 | 可观望：用户重心在办公文档、工程审查、知识库与自动化，UI/UX 属外围需求；可先观望，若涉及前端或界面评审再核对已有设计技能与配置。 | 需 Python 3.x 与 npm 安装 CLI；支持 Claude Code、Codex。Windows 原生兼容未明确实测，硬件要求低；模型费用随所用助手，无独立收费证据。 | 与 Claude Code/Codex 技能体系互补；若已有前端设计或代码审查技能需核对。与文档、知识库、自动化主线重叠少。 |
+| 2 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 851 | 8710 | 捕获浏览器网络流量并借助 AI 生成多语言类型化 API 客户端。 | 可观望：可用于自动化取数或工程接口审查，但涉及网站授权、登录态与模型调用成本；非办公文档/知识库主线，建议先小范围验证合规与稳定性。 | 需 Python 3.11+、64 位 Windows（官方支持）及 Node.js 20.19+；部分模式需 Chrome/Playwright。调用已配置模型，费用依提供商，未确认免费；硬件要求未确认。 | 可接入 Claude Code/Codex，补充网页抓取与 API 生成；与知识库采集或自动化可能有交集，需核对现有爬取、MCP 与脚本配置。 |
+| 3 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 685 | 327522 | 为 Claude Code、Codex 等代理提供技能、记忆、安全与工程审查流程的增强框架。 | 值得配置：直接服务现有 Claude Code、Codex，可补充工程审查与记忆自动化；但会改插件和 hooks，需先核对已有配置。 | 需 Node.js 18+、Git、Claude Code 2.1+；Windows 可用 PowerShell；MIT 开源，Pro 私有仓库服务收费；模型 API 费用另计，Codex 适配成熟度未确认。 | 与 Claude Code/Codex 自带技能、记忆和 hooks 可能重叠，需核对已有配置；补充审查流程。 |
+| 4 | [ruvnet/RuView](https://github.com/ruvnet/RuView) | 649 | 110096 | 利用 WiFi CSI 信号进行存在检测、生命体征监测与姿态估计的传感平台。 | 不建议配置：偏智能家居与硬件感知，不是办公文档、工程审查或知识库工具；真实使用需 ESP32 等硬件，投入与用户重点不匹配。 | 真实使用需 ESP32 CSI 节点等硬件；Docker 可跑模拟数据；Python wheel 声称支持 Windows，固件与模型兼容性未确认；MIT 开源。 | 与自动化主题仅有智能家居集成交集，需核对现有家居平台；不补充文档或审查链路。 |
+| 5 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 640 | 13828 | 本地优先的开源 AI 会议笔记，采集设备音频并转写，笔记存 SQLite。 | 可观望：Windows 端仍为测试版，实时本地转写仅限 Apple Silicon；对办公文档和知识库有间接补充，但会议记录需求不强时不必急于配置。 | Windows 10/11 x64 测试版，需 VC++ 运行库；Windows 内置 Whisper 为批量转写，要求 AVX2、FMA、F16C、BMI2；可用 BYOK API 或本地模型服务。 | 与会议记录、知识库可能互补；需核对已有录音转写、笔记或知识库工具。 |
+| 6 | [obra/superpowers](https://github.com/obra/superpowers) | 591 | 342937 | 面向编码代理的技能与开发方法框架，用技能编排需求、计划和实现。 | 值得配置：README 明确支持 Claude Code、Codex 和 Pi，贴合工程审查与自动化；建议先在一个代理试用，评估自动触发是否干扰现有流程。 | 按 Claude Code、Codex、Pi 分别安装；Pi 可用 Git 安装；无额外硬件要求；模型调用费取决于现有代理配置，未确认。 | 与 Codex、Claude Code、Pi 的现有代理能力重叠，补充流程规范；需核对已有 skills 或插件避免重复。 |
+| 7 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 546 | 54717 | 提供 3925+ 可安装的 AI agent 技能目录与本地/远程检索工具。 | 可观望：目录庞大且质量、安全需逐项审查，不宜整体安装；办公文档、工程审查和自动化有对口技能，建议按任务筛选并固定版本后小范围试用。 | 需 GitHub CLI（gh skill）或 MCP/客户端；Windows 有截断恢复文档但兼容性未完全确认；无 GPU 要求；部分技能可能产生 API/订阅费用，未确认。 | 技能文件可与 Codex、Claude Code 配合；Pi Agent 兼容未确认；与现有技能/提示词配置可能重叠，需核对已有配置。 |
+| 8 | [earendil-works/pi](https://github.com/earendil-works/pi) | 526 | 129009 | 可扩展的 AI 编码代理 CLI 与 TypeScript SDK，含统一模型接口、RPC。 | 值得配置：用户已在用 Pi Agent，应核对并固定此上游版本；其 CLI/RPC/SDK 适合自动化编排，但默认无权限隔离，需在受控目录或容器内运行。 | Windows 有 PowerShell 安装器，需 Node.js ≥22.19；无 GPU 要求；需订阅或 API Key 付费；默认无权限隔离，建议容器/沙箱。 | 与现有 Pi Agent 为同一上游，需核对安装版本；与 Codex、Claude Code 在编码代理上重叠，但可编程/RPC 更偏自动化。 |
+| 9 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | 495 | 12563 | 面向AI训练与推理的高性能分布式文件系统，支持FUSE和KV缓存。 | 不建议配置：它是大规模集群存储基础设施，需要RDMA和多节点运维，与办公文档、知识库和个人自动化场景不匹配；单机部署成本高且收益低。 | 需Ubuntu/Linux及Docker，依赖FoundationDB与RDMA等集群设施；构建约需32GiB内存和60GiB磁盘；Windows原生支持未确认。 | 与现有办公、知识库和代码代理无直接重叠；若自建NAS或数据湖需核对现有存储方案。 |
+| 10 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 414 | 60423 | 结合确定性流程与LLM Agent的代码审查CLI，支持行级评论和多语言规则。 | 值得配置：直接补足工程审查场景，支持Windows，并可接入Codex、Claude Code；确定性流水线有助于减少漏审和定位漂移，但需评估API成本与规则适配。 | Windows受支持，需Git≥2.41及npm安装；需配置LLM API（可能收费），也可用委托模式复用宿主Agent模型；硬件要求未确认。 | 与Codex、Claude Code的审查能力部分重叠；可补充确定性流水线与CI审查，需核对已有配置。 |
 
 在 Codex 里问：今天有哪些值得配置的 AI 仓库？或：评估第 3 个仓库是否适合我的电脑。由你决定哪些要配置。
 
 ## 证据与采集范围
-- [stablyai/orca README](https://github.com/stablyai/orca#readme)；最近推送 2026-12-23T02:15:45Z；许可证 MIT
-- [Leonxlnx/cinetic README](https://github.com/Leonxlnx/cinetic#readme)；最近推送 2026-12-19T21:40:49Z；许可证 MIT
-- [ruvnet/RuView README](https://github.com/ruvnet/RuView#readme)；最近推送 2026-12-23T00:21:49Z；许可证 MIT
-- [openhackai/OpenHack README](https://github.com/openhackai/OpenHack#readme)；最近推送 2026-12-22T22:29:38Z；许可证 AGPL-3.0
-- [BaaRai/ARTEX README](https://github.com/BaaRai/ARTEX#readme)；最近推送 2026-12-22T19:56:28Z；许可证 AGPL-3.0
-- [NVIDIA/garak README](https://github.com/NVIDIA/garak#readme)；最近推送 2026-12-22T20:49:28Z；许可证 Apache-2.0
-- [MengTo/Skills README](https://github.com/MengTo/Skills#readme)；最近推送 2026-12-21T09:29:42Z；许可证 MIT
-- [HKUDS/Vibe-Trading README](https://github.com/HKUDS/Vibe-Trading#readme)；最近推送 2026-12-22T03:34:56Z；许可证 MIT
-- [sickn33/agentic-awesome-skills README](https://github.com/sickn33/agentic-awesome-skills#readme)；最近推送 2026-12-23T01:33:12Z；许可证 MIT
-- [fastrepl/anarlog README](https://github.com/fastrepl/anarlog#readme)；最近推送 2026-12-23T01:54:48Z；许可证 MIT
+- [nextlevelbuilder/ui-ux-pro-max-skill README](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#readme)；最近推送 2026-12-23T16:04:40Z；许可证 MIT
+- [kalil0321/reverse-api-engineer README](https://github.com/kalil0321/reverse-api-engineer#readme)；最近推送 2026-12-23T04:26:08Z；许可证 MIT
+- [affaan-m/ECC README](https://github.com/affaan-m/ECC#readme)；最近推送 2026-12-23T12:51:01Z；许可证 MIT
+- [ruvnet/RuView README](https://github.com/ruvnet/RuView#readme)；最近推送 2026-12-24T00:21:57Z；许可证 MIT
+- [fastrepl/anarlog README](https://github.com/fastrepl/anarlog#readme)；最近推送 2026-12-24T02:26:37Z；许可证 MIT
+- [obra/superpowers README](https://github.com/obra/superpowers#readme)；最近推送 2026-12-24T02:10:43Z；许可证 MIT
+- [sickn33/agentic-awesome-skills README](https://github.com/sickn33/agentic-awesome-skills#readme)；最近推送 2026-12-23T16:57:50Z；许可证 MIT
+- [earendil-works/pi README](https://github.com/earendil-works/pi#readme)；最近推送 2026-12-23T23:36:24Z；许可证 MIT
+- [deepseek-ai/3FS README](https://github.com/deepseek-ai/3FS#readme)；最近推送 2026-12-23T07:09:17Z；许可证 MIT
+- [alibaba/open-code-review README](https://github.com/alibaba/open-code-review#readme)；最近推送 2026-12-23T12:09:16Z；许可证 Apache-2.0
 - [Trending 来源](https://github.com/trending/?since=daily)
 - [Trending 来源](https://github.com/trending/python?since=daily)
 - [Trending 来源](https://github.com/trending/typescript?since=daily)
