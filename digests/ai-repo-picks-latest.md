@@ -1,34 +1,34 @@
-# 值得配置吗？AI 仓库每日 Top 10 · 2026-12-31
+# 值得配置吗？AI 仓库每日 Top 10 · 2027-01-01
 
-采集时间：2026-12-31T02:37:52.773Z。每日综合榜及 9 个语言榜采样，AI 相关性依据仓库介绍及 topics；去重后按今日新增 Stars 降序取前十。
+采集时间：2027-01-01T02:43:07.252Z。每日综合榜及 9 个语言榜采样，AI 相关性依据仓库介绍及 topics；去重后按今日新增 Stars 降序取前十。
 排序依据为 GitHub Trending 报告的今日新增 Stars；不是总 Stars，也不是全 GitHub 的穷尽排名。建议是基于 README 的初评，未经本机安装验证。
 
 | 排名 | 仓库 | 今日新增 Stars | 总 Stars | 功能简介 | 是否值得配置 | Windows / 成本与前置条件 | 与现有工具的关系 |
 | ---: | :--- | ---: | ---: | :--- | :--- | :--- | :--- |
-| 1 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 2326 | 14899 | 将自然语言请求转为 2D 游戏角色、动作、地图与可玩网页游戏的 Agent 技能。 | 不建议配置：与办公文档、工程审查、知识库和自动化主线无直接关系，仅适合游戏美术素材试验；不必为当前目标配置。 | 需 Python 及 numpy、Pillow、scipy；以 Claude Code 插件或 Codex 技能安装；部分功能需 ffmpeg 5.1+、Blender 4.2+；模型依赖已登录 CLI，订阅可能收费；Windows 兼容性未确认。 | 与现有编码代理不冲突，属新增游戏美术技能；需核对是否已有图像或素材生成流程。 |
-| 2 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 2052 | 32217 | 面向授权红队的自主渗透测试 Agent，编排侦察、利用与后渗透攻击链。 | 不建议配置：面向授权红队渗透，非办公或工程审查用途；部署复杂且带来攻击面与合规风险，除非有明确安全测试场景，否则不配置。 | 需 Docker Compose v2；Windows 可用 PowerShell 安装但底层仍需 Docker，含 Kali 沙箱；需 LLM API（可能收费）或 Ollama；硬件未确认。 | 与 Codex、Claude Code 等编码代理用途不同，不构成替代；需核对现有安全测试与自动化流程。 |
-| 3 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 1678 | 59901 | 自托管多代理自主渗透测试平台，联动真实工具并保存证据。 | 不建议配置：面向授权渗透与漏洞验证，偏离办公文档、知识库和常规工程审查；自主攻击性操作合规与误用风险高，维护成本大。 | 需Docker、PostgreSQL与LLM；Windows宜用WSL或Docker Desktop加desktop overlay；LLM可用API或Ollama，API收费及硬件要求未确认。 | 与现有编码代理在任务编排上部分重叠；专业渗透工具链需核对当前安全评审配置。 |
-| 4 | [morluto/rea](https://github.com/morluto/rea) | 1631 | 517304 | 让编码代理通过MCP/CLI检查应用、二进制和网站行为并返回证据。 | 可观望：可为工程审查补足应用与二进制行为取证，但偏逆向、非办公文档知识库主线；安装会改代理配置且依赖外部分析器，宜先小范围试用。 | 需Node.js/npx，通过MCP接入受支持代理；深度分析依赖Hopper/Ghidra/IDA等，Windows支持未确认；本地运行，费用未确认。 | 与Claude Code/Codex/Pi Agent的MCP或技能扩展可能重叠；可补充二进制与应用行为审查，需核对已有代理配置。 |
-| 5 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | 1489 | 8798 | AI 代理驱动的视频、动效、3D 与游戏渲染引擎 | 不建议配置：主线是办公文档、工程审查与知识库；该仓库主攻视频/动效/3D/游戏渲染，关联弱。仅当有批量生成宣传视频需求时再评估。 | Windows 10/11 称可用 PowerShell 安装；本机 GPU 渲染，光追依赖硬件；README 称免费无需账号，许可证 FSL；是否捆绑 FFmpeg 未确认。 | 可经 skill/MCP 接入 Claude Code、Codex，但用于创意渲染，与文档审查类工具非同类；需核对现有配置。 |
-| 6 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 1488 | 118553 | 统一控制 Claude Code、Codex 等编码代理的桌面与远程控制台 | 值得配置：用户已用 Codex 与 Claude Code，T3 提供统一界面和手机审批，可补强工程审查与自动化；免费开源，Windows 可用。DeepSeek/Pi 接入未确认。 | Windows 桌面或 CLI；需已有 agent 订阅或 API Key；T3 免费开源(MIT)；远程访问需配置，硬件要求及 DeepSeek/Pi 兼容性未确认。 | 为 Codex、Claude Code 提供统一控制与远程审批；需核对现有终端/IDE 工作流，DeepSeek/Pi 接入未确认。 |
-| 7 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 1318 | 131303 | 让 AI 代理检索并读取多个社交平台、视频字幕和网页内容。 | 可观望：可补互联网与社区检索，但核心是社交平台抓取，登录态和反爬维护成本高；与办公文档、工程审查、知识库主线关联有限，需核对已有搜索/抓取方案。 | Python 3.10+、uv、本地后台浏览器；部分渠道需平台登录；视频转写需 Groq/OpenAI Key；云端按量计费；Windows 原生兼容性未明确，WSL/Docker 未确认；硬件未确认。 | 与 Codex/Claude Code 的网页搜索或 MCP 抓取可能重叠，也可补社区与视频资料；需核对已有配置。 |
-| 8 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 1065 | 134085 | 为编码代理提供 UI 设计审查、改进与反 AI 套路检测技能。 | 可观望：适合前端界面质量审查和设计规范落地；用户关注办公文档、工程审查、知识库，UI 设计仅覆盖部分工程审查场景，且需接入代理技能并核对现有流程。 | 需 Node/npx 或手动复制技能；检测器无需 LLM/API Key；支持 Claude Code、Codex、Pi、DeepSeek Harness；Windows 兼容性未确认；硬件未确认。 | 可与现有编码代理的代码审查互补，专注 UI/UX；需核对已有设计审查或前端规范，避免重复。 |
-| 9 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 832 | 222732 | 为编程代理注入极简开发与审查技能，并提供仓库审计、任务到 PR 流程。 | 值得配置：已用 Codex 与 Claude Code，可直接补强工程审查并减少冗余代码；但基准为项目自测，建议先在非关键仓库试用。 | 安装方式含 Claude Code/Codex 插件或复制 AGENTS.md；仓库为 JavaScript，Node/npm 依赖未明确；Windows 兼容性未确认；API 费用随现有模型。 | 与 Claude Code、Codex 内置代码审查和技能机制重叠；需核对已有规则与 hooks。 |
-| 10 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 776 | 278276 | 可自选模型的长期记忆代理，支持技能、定时任务、多消息平台与子代理。 | 可观望：记忆、定时自动化和多端接续贴合知识库与自动化，但引入新代理运行时和管理面，先评估其权限、记忆质量与维护成本。 | 宣称支持 Windows 原生、WSL2 及桌面端；安装涉及 Python、Node、ripgrep、FFmpeg 等；可用自带 API Key 或订阅，具体收费与硬件未确认。 | 与 Codex、Claude Code、Pi Agent 的代理与自动化能力部分重叠；需核对现有记忆、定时任务和消息网关配置。 |
+| 1 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 1420 | 61081 | 自托管多代理自主渗透测试平台，用真实工具执行并保留证据。 | 不建议配置：定位为自主渗透测试，具攻击性与高权限沙箱风险；与办公文档、知识库和工程审查主线关联弱，Windows 部署还需额外适配。仅明确授权安全测试时再评估。 | 需 Docker/PostgreSQL 与 LLM（Anthropic/OpenAI API 或本地 Ollama）；Windows 用 Docker Desktop 需叠加 desktop compose，WSL2 注意 /mnt/c 权限；硬件与 API 费用未确认。 | 与 Codex/Claude Code 等共享 LLM 调用能力，但定位是渗透测试编排；需核对已有安全测试配置。 |
+| 2 | [morluto/rea](https://github.com/morluto/rea) | 1416 | 518444 | 通过 MCP/CLI 让编码代理分析二进制、App 与网页并返回证据。 | 可观望：与工程审查有交集，可辅助理解第三方程序或组件；但 Windows 支持与逆向工具链未确认，对文档、知识库和自动化不是刚需，先观望。 | 需 Node.js 与支持本地 MCP 的代理（Codex/Claude Code/Pi Agent 兼容性需核对）；深度分析依赖 Hopper、Ghidra、IDA 或 Kuna；Windows 支持未确认，API 费用未确认。 | 通过 MCP 接入现有编码代理，可补充逆向分析能力；与办公文档、知识库工具重叠少，需核对已有 MCP 配置。 |
+| 3 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 1413 | 33244 | 面向红队的自主渗透测试智能体，可执行侦察、利用与横向移动。 | 不建议配置：与办公文档、工程审查、知识库和自动化主线关联弱；属于高风险攻防工具，需要明确授权，并且还要维护 Docker 与模型密钥，因此不建议贸然配置。 | 需 Docker Compose v2；支持 Windows PowerShell 或 WSL2 安装；需配置模型/API Key，费用未确认；桌面版仍在候补名单阶段。 | 可通过 MCP 接入 Claude Code/Codex，但用途是红队攻防，不属于工程审查；需核对已有 MCP 配置。 |
+| 4 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 1260 | 16007 | 将自然语言请求转为2D游戏角色、动作、地图和可玩网页游戏素材。 | 不建议配置：侧重游戏美术与浏览器小游戏生成，不符合办公文档、工程审查、知识库和自动化需求；还需引入 Python 及可选 Blender 依赖，投入产出不匹配。 | 需 Python、numpy、Pillow、scipy；通过 Claude Code/Codex 插件或手动安装；部分功能需 ffmpeg 5.1+、Blender 4.2+；Windows 兼容性未确认；API Key 可选；未见 DeepSeek/Pi Agent 支持证据。 | 同样通过 Claude Code/Codex 的插件与技能扩展工作流，但产出是游戏美术素材；需核对已有技能配置。 |
+| 5 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 1189 | 227429 | 抓取、搜索和爬取网页并转为 Markdown 或结构化数据，供智能体使用。 | 可观望：适合将网页资料沉淀进知识库或提供给编码代理；但本地版功能少于云端，云端按额度收费，应先核对现有抓取链路与合规需求。 | 提供本地二进制、自托管和云端 API；Cloud 有免费额度，部分高级功能按额度收费；AGPL-3.0；Windows 原生兼容性未确认，自托管资源未确认。 | 可能与现有知识库采集或代理网页读取能力重叠，需核对已有配置，再决定是否补充。 |
+| 6 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 968 | 90632 | 将 PDF、Office、扫描件等复杂文档解析为 Markdown 或 JSON，保留表格公式。 | 值得配置：直接服务办公文档入库和工程审查，支持 Windows 原生与本地 CPU 推理；需评估模型体积、解析耗时及许可证条款。 | Python 3.11–3.14，Windows 原生可用；首次使用下载模型，支持 CPU，GPU 加速可选；许可证未明确，硬件要求未确认。 | 可能与现有知识库文档解析链路重叠，需核对已配置解析器；可作为复杂 PDF 和扫描件的补充。 |
+| 7 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 937 | 134711 | 为编码代理提供界面设计审查、审计与反模板化规则。 | 可观望：用户重点在办公文档、工程审查、知识库与自动化，并非前端设计；README 称支持 Codex、Claude Code、Pi 等，涉及界面开发时再评估。 | 需 Node/npx 安装，技能引擎二进制随包或下载；检测器称无需 LLM/API 密钥；Windows 原生兼容性未明确确认；硬件未确认。 | 与现有编码代理的 skill 机制可互补，需核对已有配置；偏 UI 设计，不替代工程代码审查。 |
+| 8 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 619 | 278587 | 可沉淀记忆与技能、运行定时任务的多模型代理，并支持消息网关。 | 可观望：记忆、技能复用和定时自动化贴合知识库与自动化，但与现有 Codex、Claude Code、Pi、DeepSeek 高度重叠，且安装面广，宜小范围验证。 | 支持 Windows 原生 PowerShell 或 WSL2；安装器涉及 Python 3.14、Node、pnpm、ripgrep、FFmpeg；模型需自备 API 或订阅，费用未确认；硬件未确认。 | 与现有编码代理在对话、技能和自动化上重叠；记忆与消息网关可作补充，需核对已有配置。 |
+| 9 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 568 | 70406 | 面向 AI 编码代理的营销技能合集，覆盖文案、SEO、转化与增长。 | 不建议配置：内容集中在营销文案、SEO 与增长，与用户当前办公文档、工程审查、知识库和自动化主线关联弱；合作方集成增加配置与凭证成本。 | 核心技能为 Markdown，MIT 许可；可用 npx/插件安装；部分工具连接需第三方账号、凭证及付费服务；Windows 与硬件要求未确认。 | 与现有 Claude Code/Codex 技能配置需核对；功能偏营销，与工程审查、知识库、办公自动化基本不重叠。 |
+| 10 | [obra/superpowers](https://github.com/obra/superpowers) | 528 | 346596 | 面向编码代理的软件开发方法论与组合式技能框架。 | 值得配置：README 明示支持 Codex、Claude Code 和 Pi，可将需求澄清、计划、TDD 与子代理审查固化为流程，适合工程审查和自动化；建议先在单项目验证再决定全局启用。 | Shell/Markdown 技能；README 明示支持 Codex、Claude Code、Pi，DeepSeek 兼容性未确认；需按代理分别安装；无专用硬件；API 费用随模型服务商。 | 与现有 Claude Code/Codex/Pi 的规划、审查和自动化实践需核对；主要补充开发方法论与技能编排。 |
 
 在 Codex 里问：今天有哪些值得配置的 AI 仓库？或：评估第 3 个仓库是否适合我的电脑。由你决定哪些要配置。
 
 ## 证据与采集范围
-- [0x0funky/agent-sprite-forge README](https://github.com/0x0funky/agent-sprite-forge#readme)；最近推送 2026-12-29T21:19:52Z；许可证 MIT
-- [BitterSecurity/Decepticon README](https://github.com/BitterSecurity/Decepticon#readme)；最近推送 2026-12-31T02:36:24Z；许可证 Apache-2.0
-- [BaaRai/ARTEX README](https://github.com/BaaRai/ARTEX#readme)；最近推送 2026-12-31T02:36:19Z；许可证 AGPL-3.0
+- [BaaRai/ARTEX README](https://github.com/BaaRai/ARTEX#readme)；最近推送 2026-12-31T17:31:58Z；许可证 AGPL-3.0
 - [morluto/rea README](https://github.com/morluto/rea#readme)；最近推送 2026-12-30T17:27:47Z；许可证 MIT
-- [shinyobjectz/raea README](https://github.com/shinyobjectz/raea#readme)；最近推送 2026-12-31T00:38:51Z；许可证 NOASSERTION
-- [pingdotgg/t3code README](https://github.com/pingdotgg/t3code#readme)；最近推送 2026-12-31T02:37:12Z；许可证 MIT
-- [Panniantong/Agent-Reach README](https://github.com/Panniantong/Agent-Reach#readme)；最近推送 2026-12-28T09:25:09Z；许可证 MIT
-- [pbakaus/impeccable README](https://github.com/pbakaus/impeccable#readme)；最近推送 2026-12-29T15:40:39Z；许可证 Apache-2.0
-- [DietrichGebert/ponytail README](https://github.com/DietrichGebert/ponytail#readme)；最近推送 2026-12-14T17:44:57Z；许可证 MIT
-- [NousResearch/hermes-agent README](https://github.com/NousResearch/hermes-agent#readme)；最近推送 2026-12-31T02:36:35Z；许可证 NOASSERTION
+- [BitterSecurity/Decepticon README](https://github.com/BitterSecurity/Decepticon#readme)；最近推送 2027-01-01T02:37:49Z；许可证 Apache-2.0
+- [0x0funky/agent-sprite-forge README](https://github.com/0x0funky/agent-sprite-forge#readme)；最近推送 2026-12-31T19:33:36Z；许可证 MIT
+- [firecrawl/firecrawl README](https://github.com/firecrawl/firecrawl#readme)；最近推送 2026-12-31T20:42:32Z；许可证 AGPL-3.0
+- [opendatalab/MinerU README](https://github.com/opendatalab/MinerU#readme)；最近推送 2027-01-01T00:40:21Z；许可证 NOASSERTION
+- [pbakaus/impeccable README](https://github.com/pbakaus/impeccable#readme)；最近推送 2027-01-01T02:28:24Z；许可证 Apache-2.0
+- [NousResearch/hermes-agent README](https://github.com/NousResearch/hermes-agent#readme)；最近推送 2027-01-01T02:38:22Z；许可证 NOASSERTION
+- [coreyhaines31/marketingskills README](https://github.com/coreyhaines31/marketingskills#readme)；最近推送 2026-12-29T08:53:44Z；许可证 MIT
+- [obra/superpowers README](https://github.com/obra/superpowers#readme)；最近推送 2027-01-01T00:50:39Z；许可证 MIT
 - [Trending 来源](https://github.com/trending/?since=daily)
 - [Trending 来源](https://github.com/trending/python?since=daily)
 - [Trending 来源](https://github.com/trending/typescript?since=daily)
